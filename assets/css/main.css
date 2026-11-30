@@ -185,7 +185,14 @@ h1, h2, h3, .hero__title, .wordmark {
   font-weight: 650;
   letter-spacing: 0.14em;
 }
-.wordmark svg { width: 2rem; height: 2rem; }
+.wordmark img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.08);
+}
 .wordmark:hover { color: var(--white); }
 .nav-panel {
   display: flex;
@@ -838,7 +845,23 @@ h1, h2, h3, .hero__title, .wordmark {
   border-top: 1px solid rgba(247, 244, 238, 0.15);
   font-size: 0.9rem;
 }
-.footer-brand { font-family: var(--serif); font-size: 1.8rem; color: var(--snow); margin: 0 0 0.6rem; }
+.footer-brand {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  color: var(--snow);
+  margin: 0 0 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.footer-logo {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.06);
+}
 
 /* Lightbox */
 .lightbox {

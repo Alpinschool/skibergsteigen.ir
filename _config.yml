@@ -56,8 +56,8 @@ defaults:
     values:
       layout: article
 
-# Logo used by jekyll-seo-tag. Original mark, not a photograph.
-logo: /assets/images/mark.svg
+# Logo used by jekyll-seo-tag: KavehRS personal seal (color).
+logo: /assets/images/logo-color.png
 image: /assets/images/destinations/damavand/south-face-2010-1800.webp
 
 # Inquiry form. The endpoint is a public FormSubmit address, not a secret.

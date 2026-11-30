@@ -4,7 +4,10 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="footer-brand">{{ t.wordmark }}</p>
+      <p class="footer-brand">
+        <img class="footer-logo" src="{{ '/assets/images/logo-mono-256.png' | relative_url }}" width="48" height="48" alt="KAVEHRS">
+        <span>{{ t.wordmark }}</span>
+      </p>
       <p>{{ site.description }}</p>
     </div>
     <div>
