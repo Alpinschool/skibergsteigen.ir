@@ -191,7 +191,9 @@ h1, h2, h3, .hero__title, .wordmark {
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
-  background: rgba(255, 255, 255, 0.08);
+  display: block;
+  overflow: hidden;
+  clip-path: circle(50%);
 }
 .wordmark:hover { color: var(--white); }
 .nav-panel {
@@ -860,7 +862,9 @@ h1, h2, h3, .hero__title, .wordmark {
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
-  background: rgba(255, 255, 255, 0.06);
+  display: block;
+  overflow: hidden;
+  clip-path: circle(50%);
 }
 
 /* Lightbox */
