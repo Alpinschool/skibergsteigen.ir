@@ -160,6 +160,7 @@ a:hover {
   color: var(--tcs-danger);
 }
 
+.tcs-grid-2,
 .tcs-grid-3 {
   display: grid;
   gap: var(--tcs-space-5);

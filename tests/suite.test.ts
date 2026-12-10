@@ -56,8 +56,6 @@ describe("suite config", () => {
       const t = getMessages(locale);
       expect(t.mother.links.about.length).toBeGreaterThan(0);
       expect(t.mother.links.library.length).toBeGreaterThan(0);
-      expect(t.safety.summary.length).toBeGreaterThan(0);
-      expect(t.safety.linkLabel.length).toBeGreaterThan(0);
       expect(t.values.summary.length).toBeGreaterThan(0);
       expect(t.disciplines.siblingAlpineLink.length).toBeGreaterThan(0);
       expect(t.programs.howToJoinLink.length).toBeGreaterThan(0);

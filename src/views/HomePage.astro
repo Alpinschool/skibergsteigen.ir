@@ -17,6 +17,10 @@ const heroAlt =
         : locale === "fr"
           ? "Vue d’hiver au Mazandaran vers les pentes enneigées du Damavand"
           : "A winter view in Mazandaran toward the snow-covered slopes of Mount Damavand";
+const fieldTitles = [
+  t.disciplines.mountaineeringWithSkis.title,
+  t.disciplines.skiing.title,
+];
 ---
 <BaseLayout locale={locale} route="home" title={t.home.title} description={t.home.description}>
   <section class="hero" aria-label={t.home.heroTitle}>
@@ -56,19 +60,14 @@ const heroAlt =
     <div class="tcs-container">
       <h2 id="disciplines-heading">{t.home.disciplinesHeading}</h2>
       <p class="tcs-lead">{t.home.disciplinesLead}</p>
-      <div class="tcs-grid-3">
-        <article class="tcs-card discipline-block">
-          <h3>{t.disciplines.skiMountaineering.title}</h3>
-          <p class="tcs-lead">{t.disciplines.skiMountaineering.body}</p>
-        </article>
-        <article class="tcs-card discipline-block">
-          <h3>{t.disciplines.skiTouring.title}</h3>
-          <p class="tcs-lead">{t.disciplines.skiTouring.body}</p>
-        </article>
-        <article class="tcs-card discipline-block">
-          <h3>{t.disciplines.skiing.title}</h3>
-          <p class="tcs-lead">{t.disciplines.skiing.body}</p>
-        </article>
+      <div class="tcs-grid-2">
+        {
+          fieldTitles.map((title) => (
+            <article class="tcs-card discipline-block">
+              <h3>{title}</h3>
+            </article>
+          ))
+        }
       </div>
       <div class="hero-actions" style="margin-top: 1.25rem">
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "disciplines")}>{t.home.ctaDisciplines}</a>
@@ -85,14 +84,6 @@ const heroAlt =
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "programs")}>{t.nav.programs}</a>
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "reports")}>{t.nav.reports}</a>
       </div>
-    </div>
-  </section>
-
-  <section class="tcs-section" aria-labelledby="safety-heading">
-    <div class="tcs-container">
-      <h2 id="safety-heading">{t.safety.heading}</h2>
-      <p class="tcs-lead">{t.safety.summary}</p>
-      <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "about")} rel="noopener noreferrer">{t.safety.linkLabel}</a>
     </div>
   </section>
 

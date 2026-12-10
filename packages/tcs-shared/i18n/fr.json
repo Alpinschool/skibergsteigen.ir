@@ -1,17 +1,17 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Section ski-alpinisme · École de montagne de Téhéran",
-    "domainNote": "Skibergsteigen est le terme allemand courant pour le ski-alpinisme."
+    "siteTagline": "unité de ski-alpinisme · École de montagne de Téhéran",
+    "unitName": "unité de ski-alpinisme"
   },
   "nav": {
     "home": "Accueil",
-    "disciplines": "Disciplines",
+    "disciplines": "Domaines",
     "courses": "Cours",
     "programs": "Programmes et événements",
     "reports": "Comptes rendus",
     "news": "Actualités",
-    "about": "À propos de la section",
+    "about": "À propos de l’unité",
     "contact": "Contact",
     "menu": "Menu",
     "skip": "Aller au contenu",
@@ -20,7 +20,7 @@
   },
   "mother": {
     "name": "École de montagne de Téhéran",
-    "blurb": "Présentation de l’école, sections spécialisées et bibliothèque de fascicules sur le site mère.",
+    "blurb": "Présentation de l’école, unités spécialisées et bibliothèque de fascicules sur le site mère.",
     "links": {
       "about": "À propos de l’école",
       "library": "Bibliothèque de fascicules",
@@ -31,7 +31,7 @@
   },
   "sample": {
     "badge": "Données exemples",
-    "notice": "Cette section utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
+    "notice": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
   },
   "states": {
     "loading": "Chargement…",
@@ -40,90 +40,77 @@
     "retry": "Réessayer",
     "noResults": "Aucun résultat pour cette recherche."
   },
-  "safety": {
-    "heading": "Sensibilisation à la sécurité",
-    "summary": "Le ski-alpinisme demande planification, jugement hivernal et formation adaptée aux conditions réelles. Le cadrage sécurité de l’école est sur le site mère.",
-    "linkLabel": "Notes de pratique de l’école"
-  },
   "home": {
-    "title": "Skibergsteigen · Section ski-alpinisme",
-    "description": "Section Skibergsteigen de l’École de montagne de Téhéran : ski-alpinisme, ski de randonnée et ski de montagne — cours et programmes exemples.",
+    "title": "Skibergsteigen · unité de ski-alpinisme",
+    "description": "unité de ski-alpinisme de École de montagne de Téhéran : ski-alpinisme, ski — cours et programmes exemples.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "Ski-alpinisme, ski de randonnée et ski de montagne — formation, planification de randonnées et pratique responsable en terrain hivernal.",
-    "ctaDisciplines": "Disciplines",
+    "heroLead": "ski-alpinisme, ski.",
+    "ctaDisciplines": "Domaines",
     "ctaCourses": "Cours",
     "ctaPrograms": "Programmes",
-    "disciplinesHeading": "Trois champs principaux",
-    "disciplinesLead": "Cette section se concentre sur le ski-alpinisme, le ski de randonnée et le ski de montagne.",
-    "programsHeading": "Formation et programmes de randonnée",
-    "programsLead": "Cours, programmes de randonnée et événements Skibergsteigen — exemples jusqu’à confirmation.",
+    "disciplinesHeading": "Domaines de l’unité",
+    "disciplinesLead": "Domaines selon le brief du propriétaire : ski-alpinisme, ski.",
+    "programsHeading": "Formation et programmes",
+    "programsLead": "Cours, programmes et événements exemples pour cette unité — exemples jusqu’à confirmation.",
     "valuesHeading": "Valeurs de l’école",
-    "valuesLead": "Cette section suit les valeurs de l’École de montagne de Téhéran dans les programmes neige ; le cadrage complet est sur le site mère."
+    "valuesLead": "Le cadrage des valeurs de l’école est sur le site mère."
   },
   "disciplines": {
-    "title": "Disciplines Skibergsteigen",
-    "description": "Ski-alpinisme, ski de randonnée et ski de montagne dans la section Skibergsteigen — distincte des sections alpine et escalade sportive.",
-    "heading": "Disciplines de la section",
-    "lead": "Introductions propres à la section seulement ; les notes de pratique de l’école sont sur le site mère.",
-    "skiTouring": {
-      "title": "Ski de randonnée",
-      "body": "Se déplacer en montagne avec skis de randonnée et peaux — itinéraire, planification et compétences hivernales. Plus large que le ski-alpinisme technique."
+    "title": "Domaines — unité de ski-alpinisme",
+    "description": "ski-alpinisme, ski.",
+    "heading": "Présentation des domaines",
+    "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
+    "mountaineeringWithSkis": {
+      "title": "ski-alpinisme"
     },
     "skiing": {
-      "title": "Ski de montagne",
-      "body": "Ski en terrain montagneux avec accent sur le contrôle, la lecture de la neige et le choix de ligne — complémentaire à la formation Skibergsteigen, pas un substitut."
+      "title": "ski"
     },
-    "skiMountaineering": {
-      "title": "Ski-alpinisme",
-      "body": "Grimper et se déplacer en montagne avec skis et matériel d’alpinisme — compétences techniques hivernales et planification d’itinéraire. La marque Skibergsteigen nomme ce domaine."
-    },
-    "siblingAlpineBlurb": "Là où le ski-alpinisme croise les compétences d’alpinisme, poursuivez sur la section alpine.",
-    "siblingAlpineLink": "Disciplines de la section alpine"
+    "siblingAlpineBlurb": "Voir aussi :",
+    "siblingAlpineLink": "unité alpine"
   },
   "courses": {
-    "title": "Cours Skibergsteigen",
-    "description": "Cours Skibergsteigen exemples (remplaçables) — pas le catalogue complet de l’école.",
+    "title": "Cours — unité de ski-alpinisme",
+    "description": "Cours exemples pour cette unité (remplaçables).",
     "heading": "Cours et programmes éducatifs",
-    "lead": "La liste ci-dessous est un exemple pour cette section ; niveau, dates, prix et capacité ne sont pas définitifs.",
+    "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
     "motherCoursesLink": "Cours de l’école"
   },
   "programs": {
-    "title": "Programmes Skibergsteigen",
-    "description": "Programmes de randonnée et événements exemples pour la section Skibergsteigen seulement.",
-    "heading": "Programmes de randonnée et événements",
-    "lead": "Les programmes exemples illustrent la structure d’appel ; dates, capacité, prix et statut d’exécution ne sont pas confirmés.",
+    "title": "Programmes — unité de ski-alpinisme",
+    "description": "Programmes et événements exemples pour cette unité.",
+    "heading": "Programmes et événements",
+    "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "Les appels de section indiqueront ici niveau de ski et matériel une fois publiés. Les étapes d’inscription école sont sur le site mère.",
-    "howToJoinLink": "Inscription sur le site mère",
+    "howToJoinBody": "Les appels de l’unité apparaissent ici une fois publiés. Les étapes d’inscription école sont sur le site mère.",
+    "howToJoinLink": "Programmes de l’école et inscription",
     "events": "Événements exemples"
   },
   "reports": {
-    "title": "Comptes rendus Skibergsteigen",
-    "description": "Structure exemple pour les comptes rendus de randonnées Skibergsteigen terminées.",
+    "title": "Comptes rendus — unité de ski-alpinisme",
+    "description": "Structure exemple pour les comptes rendus de programmes terminés de cette unité.",
     "heading": "Comptes rendus",
-    "lead": "Les comptes rendus paraissent après la fin des programmes. Les éléments ci-dessous illustrent seulement la structure et n’énoncent pas de conditions de neige réelles."
+    "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
   },
   "news": {
-    "title": "Actualités Skibergsteigen",
-    "description": "Actualités exemples pour la section Skibergsteigen.",
+    "title": "Actualités — unité de ski-alpinisme",
+    "description": "Actualités exemples pour cette unité.",
     "heading": "Actualités",
-    "lead": "Jusqu’à la publication d’actualités réelles, seuls la mise en page et des éléments exemples apparaissent."
+    "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
   },
   "about": {
-    "title": "À propos de Skibergsteigen",
-    "description": "À propos de la section ski-alpinisme Skibergsteigen au sein de l’École de montagne de Téhéran.",
-    "heading": "À propos de la section Skibergsteigen",
-    "lead": "Section spécialisée pour le ski-alpinisme, le ski de randonnée et le ski de montagne.",
-    "body1": "Skibergsteigen est le terme allemand pour le ski-alpinisme ; ce site l’emploie naturellement aux côtés des noms persan et français de la section.",
-    "body2": "L’identité visuelle penche vers tons neige et glacier. Le texte à propos de l’école est sur le site mère.",
-    "motherAboutLink": "À propos de l’École de montagne de Téhéran",
+    "title": "À propos de l’unité de ski-alpinisme",
+    "description": "unité de ski-alpinisme au sein de École de montagne de Téhéran.",
+    "heading": "À propos de l’unité de ski-alpinisme",
+    "lead": "Voici l’unité de ski-alpinisme de École de montagne de Téhéran ; domaines : ski-alpinisme, ski.",
+    "body1": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
+    "body2": "Présentation de l’école, unités spécialisées et bibliothèque de fascicules sur le site mère.",
+    "motherAboutLink": "À propos de l’école",
     "libraryLink": "Bibliothèque de fascicules"
   },
   "contact": {
-    "title": "Contact Skibergsteigen",
-    "description": "Contact exemple pour la section Skibergsteigen ; le contact école est sur le site mère.",
-    "heading": "Contacter la section",
-    "lead": "Le formulaire ne valide que côté navigateur et n’est pas relié à un service réel.",
+    "title": "Contact — unité de ski-alpinisme",
+    "description": "Contact exemple pour cette unité ; le contact école est sur le site mère.",
     "name": "Nom",
     "email": "E-mail",
     "message": "Message",
@@ -134,18 +121,20 @@
     "placeholderEmail": "sample@example.com",
     "placeholderContact": "Adresse et téléphone réels apparaîtront ici après confirmation.",
     "motherContactLead": "Pour les demandes générales à l’école, utilisez la page contact du site mère.",
-    "motherContactLink": "Contact école"
+    "motherContactLink": "Contact école",
+    "heading": "Contacter l’unité",
+    "lead": "Le formulaire ne valide que côté navigateur et n’est pas relié à un service réel."
   },
   "values": {
-    "summary": "Soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée guident les programmes Skibergsteigen.",
-    "linkLabel": "Valeurs et à propos de l’école"
+    "summary": "Les valeurs de l’école (protéger la nature, voyage à faible impact, accessibilité, solidarité, équité et responsabilité collective) sont sur le site mère.",
+    "linkLabel": "À propos de l’école"
   },
   "footer": {
-    "photoCredit": "Photo héro : vue d’hiver vers le Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "Site mère",
     "suite": "Suite de l’école",
-    "alpine": "Section alpine",
-    "sport": "Section d’escalade sportive",
+    "photoCredit": "Photo héro : vue d’hiver vers le Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
+    "alpine": "unité alpine",
+    "sport": "unité d’escalade sportive",
     "copyrightPrefix": "© 2026",
     "copyrightAnd": "et",
     "kavehrs": "Kavehrs.com"
