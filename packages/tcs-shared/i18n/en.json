@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Ski mountaineering unit · Tehran Climbing School",
+    "siteTagline": "Ski mountaineering section · Tehran Climbing School",
     "domainNote": "Skibergsteigen is the German word commonly used for ski mountaineering."
   },
   "nav": {
@@ -11,7 +11,7 @@
     "programs": "Programs & events",
     "reports": "Reports",
     "news": "News",
-    "about": "About the unit",
+    "about": "About the section",
     "contact": "Contact",
     "menu": "Menu",
     "skip": "Skip to content",
@@ -21,7 +21,7 @@
   "mother": {
     "name": "Tehran Climbing School",
     "url": "https://climbingschool.ir",
-    "blurb": "Return to the mother site for the school overview, specialized units, and handout library."
+    "blurb": "Return to the mother site for the school overview, specialized sections, and handout library."
   },
   "sample": {
     "badge": "Sample data",
@@ -46,31 +46,35 @@
   },
   "home": {
     "title": "Skibergsteigen",
-    "description": "Ski mountaineering unit of Tehran Climbing School: training, tour programs, and responsible practice in snowy mountains.",
+    "description": "Ski mountaineering section of Tehran Climbing School: training, tour programs, and responsible practice in snowy mountains.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "Ski mountaineering and mountain skiing—training, tour planning, and responsible practice in winter terrain.",
+    "heroLead": "Ski mountaineering, ski touring, and mountain skiing—training, tour planning, and responsible practice in winter terrain.",
     "ctaDisciplines": "Disciplines",
     "ctaCourses": "Courses",
     "ctaPrograms": "Programs",
-    "disciplinesHeading": "Two main fields",
-    "disciplinesLead": "This unit focuses on mountaineering with skis and mountain skiing, while staying visually coherent with the mother site.",
+    "disciplinesHeading": "Three main fields",
+    "disciplinesLead": "This section focuses on ski mountaineering, ski touring, and mountain skiing, while staying visually coherent with the mother site.",
     "programsHeading": "Training and tour programs",
-    "programsLead": "Beyond courses, the unit presents programs and events related to Skibergsteigen.",
+    "programsLead": "Beyond courses, the section presents programs and events related to Skibergsteigen.",
     "valuesHeading": "Values we practice",
     "valuesLead": "We show values through practical examples in snow programs—not slogans alone."
   },
   "disciplines": {
     "title": "Disciplines",
-    "description": "Fields of the Skibergsteigen unit: ski mountaineering and mountain skiing.",
-    "heading": "Unit disciplines",
+    "description": "Fields of the Skibergsteigen section: ski mountaineering, ski touring, and mountain skiing.",
+    "heading": "Section disciplines",
     "lead": "The copy below is an introduction frame; operational technical details stay sample until confirmed.",
     "skiTouring": {
-      "title": "Ski mountaineering / ski touring",
-      "body": "Moving and climbing in the mountains with touring skis, skins, and mountaineering gear—route craft, planning, and winter skills."
+      "title": "Ski touring",
+      "body": "Traveling in the mountains with touring skis and skins—route craft, planning, and winter skills. Broader than technical ski mountaineering."
     },
     "skiing": {
       "title": "Mountain skiing",
       "body": "Skiing in mountain terrain with emphasis on control, reading snow, and line choice—complementary to Skibergsteigen training, not a substitute for it."
+    },
+    "skiMountaineering": {
+      "title": "Ski mountaineering",
+      "body": "Climbing and traveling in the mountains with skis and mountaineering gear—winter technical skills and route planning. The Skibergsteigen brand names this field."
     }
   },
   "courses": {
@@ -81,7 +85,7 @@
   },
   "programs": {
     "title": "Programs and events",
-    "description": "Sample tour, climb, and event programs for the Skibergsteigen unit.",
+    "description": "Sample tour, climb, and event programs for the Skibergsteigen section.",
     "heading": "Tour programs and events",
     "lead": "Sample programs illustrate call structure; dates, capacity, prices, and run status are not confirmed.",
     "howToJoin": "How to join a program",
@@ -96,22 +100,22 @@
   },
   "news": {
     "title": "News",
-    "description": "Sample news and updates for the Skibergsteigen unit.",
+    "description": "Sample news and updates for the Skibergsteigen section.",
     "heading": "News",
     "lead": "Until real news is published, only layout and sample items appear."
   },
   "about": {
-    "title": "About the unit",
-    "description": "How the Skibergsteigen unit sits within Tehran Climbing School.",
-    "heading": "About the Skibergsteigen unit",
-    "lead": "This is Tehran Climbing School’s specialized unit for ski mountaineering and mountain skiing.",
-    "body1": "Skibergsteigen is the German term for ski mountaineering; this site uses it naturally alongside Persian and English naming for the unit.",
+    "title": "About the section",
+    "description": "How the Skibergsteigen section sits within Tehran Climbing School.",
+    "heading": "About the Skibergsteigen section",
+    "lead": "This is Tehran Climbing School’s specialized section for ski mountaineering, ski touring, and mountain skiing.",
+    "body1": "Skibergsteigen is the German term for ski mountaineering; this site uses it naturally alongside Persian and English naming for the section.",
     "body2": "Design and UX stay coherent with the mother site; visual identity leans into snow and glacier tones. Operational details remain sample until confirmed."
   },
   "contact": {
     "title": "Contact",
-    "description": "Sample contact path until confirmed Skibergsteigen unit details are provided.",
-    "heading": "Contact the unit",
+    "description": "Sample contact path until confirmed Skibergsteigen section details are provided.",
+    "heading": "Contact the section",
     "lead": "The form validates in the browser only and is not connected to a live service.",
     "name": "Name",
     "email": "Email",

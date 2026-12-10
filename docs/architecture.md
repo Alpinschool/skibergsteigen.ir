@@ -1,4 +1,4 @@
-# Skibergsteigen unit architecture
+# Skibergsteigen section architecture
 
 Authoritative owner brief: Project store `docs/site-brief.md`. Mother shared kit: climbingschool.ir `docs/shared-kit.md`.
 

@@ -144,10 +144,10 @@ export const sampleNews = [
     id: "news-1",
     sample: true,
     titles: {
-      fa: "خبر نمونه: بازطراحی سایت واحد اسکی‌برگ‌اشتایگن",
-      en: "Sample news: Skibergsteigen unit site rebuild",
-      ar: "خبر نموذجي: إعادة بناء موقع وحدة سكيبيرغشتايغن",
-      fr: "Actu exemple : refonte du site de l’unité Skibergsteigen",
+      fa: "خبر نمونه: بازطراحی سایت بخش اسکی‌برگ‌اشتایگن",
+      en: "Sample news: Skibergsteigen section site rebuild",
+      ar: "خبر نموذجي: إعادة بناء موقع قسم Skibergsteigen",
+      fr: "Actu exemple : refonte du site de la section Skibergsteigen",
       de: "Beispiel-News: Neubau der Skibergsteigen-Fachbereichsseite",
     },
     dates: {
