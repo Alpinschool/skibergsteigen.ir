@@ -21,7 +21,7 @@
   "mother": {
     "name": "Teheraner Bergsteigerschule",
     "url": "https://climbingschool.ir",
-    "blurb": "Zurück zur Mutterseite für Schulüberblick, Fachbereiche und die Handbibliothek."
+    "blurb": "Zurück zur Mutterseite für Schulüberblick, Fachbereiche und die Bibliothek."
   },
   "sample": {
     "badge": "Beispieldaten",
@@ -48,12 +48,12 @@
     "title": "Skibergsteigen",
     "description": "Fachbereich Skibergsteigen der Teheraner Bergsteigerschule: Ausbildung, Tourenprogramme und verantwortungsvolle Praxis im Schneegebirge.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "Bergsteigen mit Ski und Skifahren im Gebirge — Ausbildung, Tourenplanung und verantwortungsvolle Praxis im Wintergelände.",
+    "heroLead": "Skibergsteigen, Skitouren und Skifahren im Gebirge — Ausbildung, Tourenplanung und verantwortungsvolle Praxis im Wintergelände.",
     "ctaDisciplines": "Disziplinen",
     "ctaCourses": "Kurse",
     "ctaPrograms": "Programme",
-    "disciplinesHeading": "Zwei Hauptfelder",
-    "disciplinesLead": "Dieser Fachbereich konzentriert sich auf Bergsteigen mit Ski und Skifahren im Gebirge und bleibt visuell kohärent mit der Mutterseite.",
+    "disciplinesHeading": "Drei Hauptfelder",
+    "disciplinesLead": "Dieser Fachbereich konzentriert sich auf Skibergsteigen, Skitouren und Skifahren im Gebirge und bleibt visuell kohärent mit der Mutterseite.",
     "programsHeading": "Ausbildung und Tourenprogramme",
     "programsLead": "Neben Kursen stellt der Fachbereich Programme und Events rund ums Skibergsteigen vor.",
     "valuesHeading": "Werte, die wir üben",
@@ -61,16 +61,20 @@
   },
   "disciplines": {
     "title": "Disziplinen",
-    "description": "Felder des Fachbereichs Skibergsteigen: Bergsteigen mit Ski und Skifahren im Gebirge.",
+    "description": "Felder des Fachbereichs Skibergsteigen: Skibergsteigen, Skitouren und Skifahren im Gebirge.",
     "heading": "Disziplinen des Fachbereichs",
     "lead": "Der Text unten ist ein Einführungsrahmen; operative technische Details bleiben Beispiele bis zur Bestätigung.",
     "skiTouring": {
-      "title": "Skibergsteigen / Skitouren",
-      "body": "Bewegen und Aufsteigen im Gebirge mit Tourenski, Fellen und Bergausrüstung — Routenhandwerk, Planung und Winterfähigkeiten."
+      "title": "Skitouren",
+      "body": "Bewegen im Gebirge mit Tourenski und Fellen — Routenhandwerk, Planung und Winterfähigkeiten. Breiter als technisches Skibergsteigen."
     },
     "skiing": {
       "title": "Skifahren im Gebirge",
       "body": "Skifahren im Berggelände mit Fokus auf Kontrolle, Schneelesen und Linienwahl — Ergänzung zur Skibergsteigen-Ausbildung, kein Ersatz dafür."
+    },
+    "skiMountaineering": {
+      "title": "Skibergsteigen",
+      "body": "Aufsteigen und Bewegen im Gebirge mit Ski und Bergausrüstung — winterliche Technik und Routenplanung. Die Marke Skibergsteigen benennt dieses Feld."
     }
   },
   "courses": {
@@ -104,7 +108,7 @@
     "title": "Über den Fachbereich",
     "description": "Einordnung des Fachbereichs Skibergsteigen in der Teheraner Bergsteigerschule.",
     "heading": "Über den Fachbereich Skibergsteigen",
-    "lead": "Spezialisierter Fachbereich der Teheraner Bergsteigerschule für Bergsteigen mit Ski und Skifahren im Gebirge.",
+    "lead": "Spezialisierter Fachbereich der Teheraner Bergsteigerschule für Skibergsteigen, Skitouren und Skifahren im Gebirge.",
     "body1": "Skibergsteigen ist der deutsche Fachbegriff für Bergsteigen mit Ski; diese Website verwendet ihn natürlich neben den persischen und englischen Bezeichnungen des Fachbereichs.",
     "body2": "Design und UX bleiben kohärent mit der Mutterseite; die visuelle Identität neigt zu Schnee- und Gletschertönen. Operative Details bleiben Beispiele bis zur Bestätigung."
   },

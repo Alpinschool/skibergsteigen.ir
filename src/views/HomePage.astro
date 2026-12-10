@@ -60,6 +60,10 @@ const heroAlt =
       <p class="tcs-lead">{t.home.disciplinesLead}</p>
       <div class="tcs-grid-3">
         <article class="tcs-card discipline-block">
+          <h3>{t.disciplines.skiMountaineering.title}</h3>
+          <p class="tcs-lead">{t.disciplines.skiMountaineering.body}</p>
+        </article>
+        <article class="tcs-card discipline-block">
           <h3>{t.disciplines.skiTouring.title}</h3>
           <p class="tcs-lead">{t.disciplines.skiTouring.body}</p>
         </article>
@@ -67,11 +71,9 @@ const heroAlt =
           <h3>{t.disciplines.skiing.title}</h3>
           <p class="tcs-lead">{t.disciplines.skiing.body}</p>
         </article>
-        <article class="tcs-card">
-          <h3>{t.nav.disciplines}</h3>
-          <p class="tcs-lead">{t.disciplines.lead}</p>
-          <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "disciplines")}>{t.home.ctaDisciplines}</a>
-        </article>
+      </div>
+      <div class="hero-actions" style="margin-top: 1.25rem">
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "disciplines")}>{t.home.ctaDisciplines}</a>
       </div>
     </div>
   </section>

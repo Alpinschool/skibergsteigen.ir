@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Unité ski-alpinisme · École d’escalade de Téhéran",
+    "siteTagline": "Section ski-alpinisme · École de montagne de Téhéran",
     "domainNote": "Skibergsteigen est le terme allemand courant pour le ski-alpinisme."
   },
   "nav": {
@@ -11,17 +11,17 @@
     "programs": "Programmes et événements",
     "reports": "Comptes rendus",
     "news": "Actualités",
-    "about": "À propos de l’unité",
+    "about": "À propos de la section",
     "contact": "Contact",
     "menu": "Menu",
     "skip": "Aller au contenu",
     "language": "Langue",
-    "mother": "École d’escalade de Téhéran"
+    "mother": "École de montagne de Téhéran"
   },
   "mother": {
-    "name": "École d’escalade de Téhéran",
+    "name": "École de montagne de Téhéran",
     "url": "https://climbingschool.ir",
-    "blurb": "Retour au site mère pour la présentation de l’école, des unités spécialisées et de la bibliothèque de fascicules."
+    "blurb": "Retour au site mère pour la présentation de l’école, des sections spécialisées et de la bibliothèque de fascicules."
   },
   "sample": {
     "badge": "Données exemples",
@@ -46,31 +46,35 @@
   },
   "home": {
     "title": "Skibergsteigen",
-    "description": "Unité ski-alpinisme de l’École d’escalade de Téhéran : formation, programmes de randonnée et pratique responsable en montagne enneigée.",
+    "description": "Section ski-alpinisme de l’École de montagne de Téhéran : formation, programmes de randonnée et pratique responsable en montagne enneigée.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "Ski-alpinisme et ski de montagne — formation, planification de randonnées et pratique responsable en terrain hivernal.",
+    "heroLead": "Ski-alpinisme, ski de randonnée et ski de montagne — formation, planification de randonnées et pratique responsable en terrain hivernal.",
     "ctaDisciplines": "Disciplines",
     "ctaCourses": "Cours",
     "ctaPrograms": "Programmes",
-    "disciplinesHeading": "Deux champs principaux",
-    "disciplinesLead": "Cette unité se concentre sur l’alpinisme à skis et le ski de montagne, tout en restant cohérente avec le site mère.",
+    "disciplinesHeading": "Trois champs principaux",
+    "disciplinesLead": "Cette section se concentre sur le ski-alpinisme, le ski de randonnée et le ski de montagne, tout en restant cohérente avec le site mère.",
     "programsHeading": "Formation et programmes de randonnée",
-    "programsLead": "Au-delà des cours, l’unité présente programmes et événements liés au Skibergsteigen.",
+    "programsLead": "Au-delà des cours, la section présente programmes et événements liés au Skibergsteigen.",
     "valuesHeading": "Valeurs que nous pratiquons",
     "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes neige — pas seulement par des slogans."
   },
   "disciplines": {
     "title": "Disciplines",
-    "description": "Domaines de l’unité Skibergsteigen : ski-alpinisme et ski de montagne.",
-    "heading": "Disciplines de l’unité",
+    "description": "Domaines de la section Skibergsteigen : ski-alpinisme, ski de randonnée et ski de montagne.",
+    "heading": "Disciplines de la section",
     "lead": "Le texte ci-dessous est un cadre d’introduction ; les détails techniques opérationnels restent exemples jusqu’à confirmation.",
     "skiTouring": {
-      "title": "Ski-alpinisme / randonnée à ski",
-      "body": "Se déplacer et grimper en montagne avec skis de randonnée, peaux et matériel d’alpinisme — itinéraire, planification et compétences hivernales."
+      "title": "Ski de randonnée",
+      "body": "Se déplacer en montagne avec skis de randonnée et peaux — itinéraire, planification et compétences hivernales. Plus large que le ski-alpinisme technique."
     },
     "skiing": {
       "title": "Ski de montagne",
       "body": "Ski en terrain montagneux avec accent sur le contrôle, la lecture de la neige et le choix de ligne — complémentaire à la formation Skibergsteigen, pas un substitut."
+    },
+    "skiMountaineering": {
+      "title": "Ski-alpinisme",
+      "body": "Grimper et se déplacer en montagne avec skis et matériel d’alpinisme — compétences techniques hivernales et planification d’itinéraire. La marque Skibergsteigen nomme ce domaine."
     }
   },
   "courses": {
@@ -81,7 +85,7 @@
   },
   "programs": {
     "title": "Programmes et événements",
-    "description": "Programmes de randonnée, courses et événements exemples pour l’unité Skibergsteigen.",
+    "description": "Programmes de randonnée, courses et événements exemples pour la section Skibergsteigen.",
     "heading": "Programmes de randonnée et événements",
     "lead": "Les programmes exemples illustrent la structure d’appel ; dates, capacité, prix et statut d’exécution ne sont pas confirmés.",
     "howToJoin": "Comment rejoindre un programme",
@@ -96,22 +100,22 @@
   },
   "news": {
     "title": "Actualités",
-    "description": "Actualités et mises à jour exemples pour l’unité Skibergsteigen.",
+    "description": "Actualités et mises à jour exemples pour la section Skibergsteigen.",
     "heading": "Actualités",
     "lead": "Jusqu’à la publication d’actualités réelles, seuls la mise en page et des éléments exemples apparaissent."
   },
   "about": {
-    "title": "À propos de l’unité",
-    "description": "Place de l’unité Skibergsteigen au sein de l’École d’escalade de Téhéran.",
-    "heading": "À propos de l’unité Skibergsteigen",
-    "lead": "Unité spécialisée de l’École d’escalade de Téhéran pour le ski-alpinisme et le ski de montagne.",
-    "body1": "Skibergsteigen est le terme allemand pour le ski-alpinisme ; ce site l’emploie naturellement aux côtés des noms persan et anglais de l’unité.",
+    "title": "À propos de la section",
+    "description": "Place de la section Skibergsteigen au sein de l’École de montagne de Téhéran.",
+    "heading": "À propos de la section Skibergsteigen",
+    "lead": "Section spécialisée de l’École de montagne de Téhéran pour le ski-alpinisme, le ski de randonnée et le ski de montagne.",
+    "body1": "Skibergsteigen est le terme allemand pour le ski-alpinisme ; ce site l’emploie naturellement aux côtés des noms persan et français de la section.",
     "body2": "Design et UX restent cohérents avec le site mère ; l’identité visuelle penche vers tons neige et glacier. Les détails opérationnels restent exemples jusqu’à confirmation."
   },
   "contact": {
     "title": "Contact",
-    "description": "Chemin de contact exemple jusqu’à confirmation des détails de l’unité Skibergsteigen.",
-    "heading": "Contacter l’unité",
+    "description": "Chemin de contact exemple jusqu’à confirmation des détails de la section Skibergsteigen.",
+    "heading": "Contacter la section",
     "lead": "Le formulaire ne valide que côté navigateur et n’est pas relié à un service réel.",
     "name": "Nom",
     "email": "E-mail",
@@ -146,7 +150,7 @@
     }
   },
   "footer": {
-    "rights": "Skibergsteigen · École d’escalade de Téhéran",
+    "rights": "Skibergsteigen · École de montagne de Téhéran",
     "photoCredit": "Photo héro : vue d’hiver vers le Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "Site mère"
   },
