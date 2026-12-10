@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getMessages, type Locale } from "../lib/i18n";
+import { alpineUrl, getMessages, motherUrl, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -24,15 +24,14 @@ const t = getMessages(locale);
           <p class="tcs-lead">{t.disciplines.skiing.body}</p>
         </article>
       </div>
+      <div class="mother-strip" style="margin-top: 2rem">
+        <p>{t.disciplines.siblingAlpineBlurb}</p>
+        <a class="tcs-btn tcs-btn-ghost" href={alpineUrl(locale, "disciplines")} rel="noopener noreferrer">{t.disciplines.siblingAlpineLink}</a>
+      </div>
       <div style="margin-top: 2rem">
         <h2>{t.safety.heading}</h2>
-        <p class="tcs-lead">{t.safety.lead}</p>
-        <ul class="safety-list">
-          {t.safety.points.map((point) => (
-            <li><p>{point}</p></li>
-          ))}
-        </ul>
-        <p class="tcs-notice">{t.safety.disclaimer}</p>
+        <p class="tcs-lead">{t.safety.summary}</p>
+        <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "about")} rel="noopener noreferrer">{t.safety.linkLabel}</a>
       </div>
     </div>
   </section>

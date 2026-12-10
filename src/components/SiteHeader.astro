@@ -3,6 +3,7 @@ import LanguageSwitcher from "./LanguageSwitcher.astro";
 import {
   getMessages,
   localePath,
+  motherUrl,
   type Locale,
   type RouteKey,
 } from "../lib/i18n";
@@ -54,7 +55,7 @@ const links: { key: RouteKey; label: string }[] = [
           ))
         }
         <li>
-          <a class="mother" href={t.mother.url} rel="noopener noreferrer">{t.nav.mother}</a>
+          <a class="mother" href={motherUrl(locale)} rel="noopener noreferrer">{t.nav.mother}</a>
         </li>
       </ul>
       <LanguageSwitcher locale={locale} route={route} label={t.nav.language} />

@@ -44,8 +44,8 @@ describe("translation catalogs", () => {
       expect(messages.meta.siteName.length).toBeGreaterThan(0);
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
       expect(messages.sample.badge.length).toBeGreaterThan(0);
-      expect(messages.mother.url).toBe("https://climbingschool.ir");
-      expect(messages.safety.disclaimer.length).toBeGreaterThan(0);
+      expect(messages.mother.name.length).toBeGreaterThan(0);
+      expect(messages.safety.summary.length).toBeGreaterThan(0);
       expect(messages.disciplines.skiMountaineering.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.skiTouring.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.skiing.title.length).toBeGreaterThan(0);

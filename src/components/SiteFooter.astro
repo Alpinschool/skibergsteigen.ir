@@ -1,5 +1,12 @@
 ---
-import { getMessages, localePath, type Locale } from "../lib/i18n";
+import {
+  alpineUrl,
+  getMessages,
+  localePath,
+  motherUrl,
+  sportUrl,
+  type Locale,
+} from "../lib/i18n";
 interface Props {
   locale: Locale;
 }
@@ -18,14 +25,38 @@ const year = new Date().getFullYear();
       <p class="label">{t.footer.motherLink}</p>
       <ul>
         <li>
-          <a href={t.mother.url} rel="noopener noreferrer">{t.mother.name}</a>
+          <a href={motherUrl(locale)} rel="noopener noreferrer">{t.mother.name}</a>
+        </li>
+        <li>
+          <a href={motherUrl(locale, "about")} rel="noopener noreferrer">{t.mother.links.about}</a>
+        </li>
+        <li>
+          <a href={motherUrl(locale, "library")} rel="noopener noreferrer">{t.mother.links.library}</a>
+        </li>
+        <li>
+          <a href={motherUrl(locale, "programs")} rel="noopener noreferrer">{t.mother.links.programs}</a>
+        </li>
+        <li>
+          <a href={motherUrl(locale, "contact")} rel="noopener noreferrer">{t.mother.links.contact}</a>
         </li>
         <li><a href={localePath(locale, "about")}>{t.nav.about}</a></li>
         <li><a href={localePath(locale, "contact")}>{t.nav.contact}</a></li>
       </ul>
     </div>
     <div>
-      <p class="muted">© {year} {t.footer.rights}</p>
+      <p class="label">{t.footer.suite}</p>
+      <ul>
+        <li>
+          <a href={motherUrl(locale)} rel="noopener noreferrer">{t.nav.mother}</a>
+        </li>
+        <li>
+          <a href={alpineUrl(locale)} rel="noopener noreferrer">{t.footer.alpine}</a>
+        </li>
+        <li>
+          <a href={sportUrl(locale)} rel="noopener noreferrer">{t.footer.sport}</a>
+        </li>
+      </ul>
+      <p class="muted" style="margin-top: 1rem">© {year} {t.footer.rights}</p>
       <p class="muted small">
         {t.footer.photoCredit} —
         <a

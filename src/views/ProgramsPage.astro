@@ -2,7 +2,7 @@
 import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleEvents, samplePrograms } from "../data/sample";
-import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { getMessages, localePath, motherUrl, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -48,7 +48,10 @@ const t = getMessages(locale);
 
       <h2 style="margin-top: 2.5rem">{t.programs.howToJoin}</h2>
       <p class="tcs-lead">{t.programs.howToJoinBody}</p>
-      <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "contact")}>{t.nav.contact}</a>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={motherUrl(locale, "programs")} rel="noopener noreferrer">{t.programs.howToJoinLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "contact")}>{t.nav.contact}</a>
+      </div>
     </div>
   </section>
 </BaseLayout>
