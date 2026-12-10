@@ -44,8 +44,8 @@ describe("translation catalogs", () => {
       expect(messages.meta.siteName.length).toBeGreaterThan(0);
       expect(messages.meta.unitName.length).toBeGreaterThan(0);
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
-      expect(messages.sample.badge.length).toBeGreaterThan(0);
       expect(messages.mother.name.length).toBeGreaterThan(0);
+      expect((messages as { sample?: unknown }).sample).toBeUndefined();
       expect(messages.disciplines.mountaineeringWithSkis.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.skiing.title.length).toBeGreaterThan(0);
     }

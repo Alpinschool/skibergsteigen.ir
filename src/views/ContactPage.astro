@@ -1,6 +1,5 @@
 ---
 import ContactForm from "../components/ContactForm.astro";
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, motherUrl, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
@@ -12,11 +11,6 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.contact.heading}</h1>
       <p class="tcs-lead">{t.contact.lead}</p>
-      <p class="tcs-notice">
-        <SampleBadge t={t} />
-        {" "}
-        {t.contact.placeholderContact}
-      </p>
       <p class="tcs-lead">{t.contact.motherContactLead}</p>
       <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "contact")} rel="noopener noreferrer">{t.contact.motherContactLink}</a>
       <div style="margin-top: 1.5rem">

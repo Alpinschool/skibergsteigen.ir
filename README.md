@@ -23,4 +23,3 @@ See [`docs/shared-kit.md`](docs/shared-kit.md) and [`docs/architecture.md`](docs
 
 ## Content note
 
-Courses, instructors, dates, prices, contacts, programs, events, and reports are **sample / replaceable** until the owner supplies confirmed data. Safety text is general awareness only. No outside organizational affiliations are claimed. Snow and avalanche conditions are never invented.

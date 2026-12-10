@@ -29,10 +29,6 @@
       "contact": "Schulkontakt"
     }
   },
-  "sample": {
-    "badge": "Beispieldaten",
-    "notice": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
-  },
   "states": {
     "loading": "Wird geladen…",
     "empty": "Noch nichts anzuzeigen.",
@@ -42,7 +38,7 @@
   },
   "home": {
     "title": "Skibergsteigen · Bergski-Einheit",
-    "description": "Bergski-Einheit der Teheraner Bergsteigerschule: Bergsteigen mit Ski und Skifahren — Beispielkurse und Programme.",
+    "description": "Bergski-Einheit der Teheraner Bergsteigerschule: Bergsteigen mit Ski und Skifahren.",
     "heroTitle": "Skibergsteigen",
     "heroLead": "Bergsteigen mit Ski und Skifahren.",
     "ctaDisciplines": "Felder",
@@ -51,7 +47,7 @@
     "disciplinesHeading": "Felder der Einheit",
     "disciplinesLead": "Felder laut Eigentümer-Brief: Bergsteigen mit Ski und Skifahren.",
     "programsHeading": "Ausbildung und Programme",
-    "programsLead": "Beispielkurse, Programme und Events für diese Einheit — Beispiele bis zur Bestätigung.",
+    "programsLead": "Kurse, Programme und Events dieser Einheit.",
     "valuesHeading": "Werte der Schule",
     "valuesLead": "Der Schulwerte-Rahmen steht auf der Mutterseite."
   },
@@ -59,7 +55,6 @@
     "title": "Felder — Bergski-Einheit",
     "description": "Bergsteigen mit Ski und Skifahren.",
     "heading": "Einführung der Felder",
-    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "mountaineeringWithSkis": {
       "title": "Bergsteigen mit Ski"
     },
@@ -71,55 +66,48 @@
   },
   "courses": {
     "title": "Kurse — Bergski-Einheit",
-    "description": "Beispielkurse für diese Einheit (ersetzbar).",
+    "description": "Kurse und Ausbildungsprogramme der Bergski-Einheit.",
     "heading": "Kurse und Ausbildungsprogramme",
-    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "motherCoursesLink": "Schulkurse"
   },
   "programs": {
     "title": "Programme — Bergski-Einheit",
-    "description": "Beispielprogramme und Events für diese Einheit.",
+    "description": "Programme und Events der Bergski-Einheit.",
     "heading": "Programme und Events",
-    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
     "howToJoinBody": "Ausschreibungen der Einheit erscheinen hier nach Veröffentlichung. Schulweite Teilnahmeschritte stehen auf der Mutterseite.",
     "howToJoinLink": "Schulprogramme & Teilnahme",
-    "events": "Beispiel-Events"
+    "events": "Events"
   },
   "reports": {
     "title": "Berichte — Bergski-Einheit",
-    "description": "Beispielstruktur für abgeschlossene Programmberichte dieser Einheit.",
-    "heading": "Berichte",
-    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
+    "description": "Berichte abgeschlossener Programme der Bergski-Einheit.",
+    "heading": "Berichte"
   },
   "news": {
     "title": "News — Bergski-Einheit",
-    "description": "Beispiel-News für diese Einheit.",
-    "heading": "News",
-    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
+    "description": "News der Bergski-Einheit.",
+    "heading": "News"
   },
   "about": {
     "title": "Über die Bergski-Einheit",
     "description": "Bergski-Einheit in der Teheraner Bergsteigerschule.",
     "heading": "Über die Bergski-Einheit",
     "lead": "Dies ist die Bergski-Einheit der Teheraner Bergsteigerschule; Felder: Bergsteigen mit Ski und Skifahren.",
-    "body1": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
-    "body2": "Schulüberblick, spezialisierte Einheiten und Bibliothek liegen auf der Mutterseite.",
     "motherAboutLink": "Über die Schule",
-    "libraryLink": "Handout-Bibliothek"
+    "libraryLink": "Handout-Bibliothek",
+    "body": "Schulüberblick, spezialisierte Einheiten und Bibliothek liegen auf der Mutterseite."
   },
   "contact": {
     "title": "Kontakt — Bergski-Einheit",
-    "description": "Beispiel-Kontakt für diese Einheit; Schulkontakt auf der Mutterseite.",
+    "description": "Kontakt zur Bergski-Einheit; Schulkontakt auf der Mutterseite.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
-    "submit": "Beispiel senden",
-    "success": "Lokal akzeptiert (echte Zustellung ist noch nicht aktiv).",
+    "submit": "Senden",
+    "success": "Lokal geprüft; Zustellung ist nicht verbunden.",
     "emailError": "Gültige E-Mail eingeben.",
     "required": "Dieses Feld ist erforderlich.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Echte Adresse und Telefonnummer erscheinen hier nach Bestätigung.",
     "motherContactLead": "Für schulweite Anfragen die Kontaktseite der Mutterseite nutzen.",
     "motherContactLink": "Schulkontakt",
     "heading": "Kontakt zur Einheit",

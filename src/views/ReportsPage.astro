@@ -1,7 +1,6 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { sampleReports } from "../data/sample";
+import { unitReports } from "../data/content";
 import { getMessages, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -11,18 +10,14 @@ const t = getMessages(locale);
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.reports.heading}</h1>
-      <p class="tcs-lead">{t.reports.lead}</p>
-      <p class="tcs-notice">{t.sample.notice}</p>
       {
-        sampleReports.length === 0 ? (
+        unitReports.length === 0 ? (
           <div class="tcs-status" role="status">{t.states.empty}</div>
         ) : (
           <div class="tcs-grid-3">
-            {sampleReports.map((report) => (
+            {unitReports.map((item) => (
               <article class="tcs-card">
-                <div class="item-meta"><SampleBadge t={t} /></div>
-                <h2>{report.titles[locale]}</h2>
-                <p class="tcs-lead">{report.summaries[locale]}</p>
+                <h2>{item.titles[locale]}</h2>
               </article>
             ))}
           </div>
