@@ -1,6 +1,6 @@
 # skibergsteigen.ir — Skibergsteigen (Tehran Climbing School)
 
-Multilingual static site for the **ski mountaineering unit** (واحد کوهنوردی با اسکی / Skibergsteigen) of Tehran Climbing School (مدرسه کوهنوردی تهران).
+Multilingual static site for the **mountain skiing unit** (واحد اسکی کوهستان / Skibergsteigen) of Tehran Climbing School (مدرسه کوهنوردی تهران).
 
 - Stack: Astro (static) + TypeScript + shared kit in `packages/tcs-shared`
 - Locales: `fa` (default at `/`), `en`, `ar`, `fr`, `de`
@@ -23,4 +23,3 @@ See [`docs/shared-kit.md`](docs/shared-kit.md) and [`docs/architecture.md`](docs
 
 ## Content note
 
-Courses, instructors, dates, prices, contacts, programs, events, and reports are **sample / replaceable** until the owner supplies confirmed data. Safety text is general awareness only. No outside organizational affiliations are claimed. Snow and avalanche conditions are never invented.

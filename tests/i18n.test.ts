@@ -44,32 +44,24 @@ describe("translation catalogs", () => {
       expect(messages.meta.siteName.length).toBeGreaterThan(0);
       expect(messages.meta.unitName.length).toBeGreaterThan(0);
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
-      expect(messages.sample.badge.length).toBeGreaterThan(0);
       expect(messages.mother.name.length).toBeGreaterThan(0);
+      expect((messages as { sample?: unknown }).sample).toBeUndefined();
       expect(messages.disciplines.mountaineeringWithSkis.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.skiing.title.length).toBeGreaterThan(0);
-      expect(
-        (messages.disciplines as { skiTouring?: unknown }).skiTouring,
-      ).toBeUndefined();
     }
   });
 
-  it("uses brief-wording unit names and exact fields", () => {
-    expect(getMessages("fa").meta.unitName).toBe("واحد کوهنوردی با اسکی");
-    expect(getMessages("en").meta.unitName).toBe("Ski mountaineering unit");
-    expect(getMessages("ar").meta.unitName).toBe("وحدة تسلق الجبال بالتزلج");
-    expect(getMessages("fr").meta.unitName).toBe("unité de ski-alpinisme");
-    expect(getMessages("de").meta.unitName).toBe("Skibergsteigen-Einheit");
+  it("uses Persian brief + unit-translations.md names and fields", () => {
+    expect(getMessages("fa").meta.unitName).toBe("واحد اسکی کوهستان");
+    expect(getMessages("en").meta.unitName).toBe("Mountain skiing unit");
+    expect(getMessages("ar").meta.unitName).toBe("وحدة التزلج الجبلي");
+    expect(getMessages("fr").meta.unitName).toBe("unité de ski de montagne");
+    expect(getMessages("de").meta.unitName).toBe("Bergski-Einheit");
 
-    expect(getMessages("fa").meta.siteTagline).toContain("واحد");
-    expect(getMessages("fa").meta.siteTagline).not.toContain("بخش");
-    expect(getMessages("en").meta.siteTagline.toLowerCase()).toContain("unit");
-    expect(getMessages("en").meta.siteTagline.toLowerCase()).not.toContain("section");
-    expect(getMessages("ar").meta.siteTagline).toContain("وحدة");
-    expect(getMessages("ar").meta.siteTagline).not.toContain("قسم");
-    expect(getMessages("fr").meta.siteTagline.toLowerCase()).toContain("unité");
-    expect(getMessages("de").meta.siteTagline).toContain("Einheit");
-    expect(getMessages("de").meta.siteTagline).not.toContain("Fachbereich");
+    expect(getMessages("en").meta.unitName.toLowerCase()).not.toContain(
+      "ski mountaineering",
+    );
+    expect(getMessages("fa").meta.unitName).not.toContain("کوهنوردی با اسکی");
 
     expect(getMessages("en").disciplines.mountaineeringWithSkis.title).toBe(
       "mountaineering with skis",
@@ -80,17 +72,31 @@ describe("translation catalogs", () => {
     );
     expect(getMessages("fa").disciplines.skiing.title).toBe("اسکی");
     expect(getMessages("fr").disciplines.mountaineeringWithSkis.title).toBe(
-      "ski-alpinisme",
+      "alpinisme à skis",
     );
-    expect(getMessages("fr").disciplines.skiing.title).toBe("ski");
+    expect(getMessages("ar").disciplines.mountaineeringWithSkis.title).toBe(
+      "تسلق الجبال بالتزلج",
+    );
     expect(getMessages("de").disciplines.mountaineeringWithSkis.title).toBe(
       "Bergsteigen mit Ski",
     );
-    expect(getMessages("de").disciplines.skiing.title).toBe("Skifahren");
 
+    expect(getMessages("fa").footer.alpine).toBe("واحد آلپاین");
+    expect(getMessages("fa").footer.sport).toBe(
+      "واحد سنگ‌نوردی و صعود ورزشی",
+    );
     expect(getMessages("en").footer.alpine).toBe("Alpine unit");
-    expect(getMessages("en").footer.sport).toBe("Sport climbing unit");
-    expect(getMessages("fa").footer.alpine).toBe("واحد آلپی");
-    expect(getMessages("fa").footer.sport).toBe("واحد سنگ‌نوردی ورزشی");
+    expect(getMessages("en").footer.sport).toBe(
+      "Rock climbing and sport climbing unit",
+    );
+    expect(getMessages("ar").footer.sport).toBe(
+      "وحدة تسلق الصخور والتسلق الرياضي",
+    );
+    expect(getMessages("fr").footer.sport).toBe(
+      "unité d’escalade et d’escalade sportive",
+    );
+    expect(getMessages("de").footer.sport).toBe(
+      "Einheit für Felsklettern und Sportklettern",
+    );
   });
 });

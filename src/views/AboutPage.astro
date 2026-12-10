@@ -1,7 +1,5 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { sampleInstructors } from "../data/sample";
 import { getMessages, motherUrl, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -12,8 +10,7 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.about.heading}</h1>
       <p class="tcs-lead">{t.about.lead}</p>
-      <p>{t.about.body1}</p>
-      <p>{t.about.body2}</p>
+      <p>{t.about.body}</p>
       <div class="hero-actions" style="margin-top: 1.25rem">
         <a class="tcs-btn tcs-btn-primary" href={motherUrl(locale, "about")} rel="noopener noreferrer">{t.about.motherAboutLink}</a>
         <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "library")} rel="noopener noreferrer">{t.about.libraryLink}</a>
@@ -21,19 +18,6 @@ const t = getMessages(locale);
       <div class="mother-strip" style="margin-top: 1.5rem">
         <p>{t.mother.blurb}</p>
         <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale)} rel="noopener noreferrer">{t.mother.name}</a>
-      </div>
-      <h2 style="margin-top: 2.5rem">{t.sample.badge}</h2>
-      <p class="tcs-notice">{t.sample.notice}</p>
-      <div class="tcs-grid-3">
-        {
-          sampleInstructors.map((person) => (
-            <article class="tcs-card">
-              <div class="item-meta"><SampleBadge t={t} /></div>
-              <h3>{person.names[locale]}</h3>
-              <p class="tcs-lead">{person.roles[locale]}</p>
-            </article>
-          ))
-        }
       </div>
     </div>
   </section>

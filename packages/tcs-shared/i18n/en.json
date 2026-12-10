@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Ski mountaineering unit · Tehran Climbing School",
-    "unitName": "Ski mountaineering unit"
+    "siteTagline": "Mountain skiing unit · Tehran Climbing School",
+    "unitName": "Mountain skiing unit"
   },
   "nav": {
     "home": "Home",
@@ -29,10 +29,6 @@
       "contact": "School contact"
     }
   },
-  "sample": {
-    "badge": "Sample data",
-    "notice": "This unit uses clearly marked, replaceable sample content and is not final until confirmed."
-  },
   "states": {
     "loading": "Loading…",
     "empty": "Nothing to show yet.",
@@ -41,25 +37,24 @@
     "noResults": "No results match this search."
   },
   "home": {
-    "title": "Skibergsteigen · Ski mountaineering unit",
-    "description": "Ski mountaineering unit of Tehran Climbing School: mountaineering with skis, skiing — sample courses and programs.",
+    "title": "Skibergsteigen · Mountain skiing unit",
+    "description": "Mountain skiing unit of Tehran Climbing School: mountaineering with skis and skiing.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "mountaineering with skis, skiing.",
+    "heroLead": "mountaineering with skis and skiing.",
     "ctaDisciplines": "Fields",
     "ctaCourses": "Courses",
     "ctaPrograms": "Programs",
     "disciplinesHeading": "Unit fields",
-    "disciplinesLead": "Fields as in the owner brief: mountaineering with skis, skiing.",
+    "disciplinesLead": "Fields as in the owner brief: mountaineering with skis and skiing.",
     "programsHeading": "Training and programs",
-    "programsLead": "Sample courses, programs, and events for this unit — sample until confirmed.",
+    "programsLead": "Courses, programs, and events for this unit.",
     "valuesHeading": "School values",
     "valuesLead": "School values framing lives on the mother site."
   },
   "disciplines": {
-    "title": "Ski mountaineering unit fields",
-    "description": "mountaineering with skis, skiing.",
+    "title": "Mountain skiing unit fields",
+    "description": "mountaineering with skis and skiing.",
     "heading": "Introduction of fields",
-    "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
     "mountaineeringWithSkis": {
       "title": "mountaineering with skis"
     },
@@ -70,56 +65,49 @@
     "siblingAlpineLink": "Alpine unit"
   },
   "courses": {
-    "title": "Ski mountaineering unit courses",
-    "description": "Sample courses for this unit (replaceable).",
+    "title": "Mountain skiing unit courses",
+    "description": "Courses and educational programs of the mountain skiing unit.",
     "heading": "Courses and educational programs",
-    "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
     "motherCoursesLink": "School courses"
   },
   "programs": {
-    "title": "Ski mountaineering unit programs",
-    "description": "Sample programs and events for this unit.",
+    "title": "Mountain skiing unit programs",
+    "description": "Programs and events of the mountain skiing unit.",
     "heading": "Programs and events",
-    "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
     "howToJoin": "How to join a program",
     "howToJoinBody": "Unit calls appear here when published. School-wide joining steps live on the mother site.",
     "howToJoinLink": "School programs & how to join",
-    "events": "Sample events"
+    "events": "Events"
   },
   "reports": {
-    "title": "Ski mountaineering unit reports",
-    "description": "Sample structure for completed program reports of this unit.",
-    "heading": "Reports",
-    "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed."
+    "title": "Mountain skiing unit reports",
+    "description": "Reports of completed programs of the mountain skiing unit.",
+    "heading": "Reports"
   },
   "news": {
-    "title": "Ski mountaineering unit news",
-    "description": "Sample news for this unit.",
-    "heading": "News",
-    "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed."
+    "title": "Mountain skiing unit news",
+    "description": "News of the mountain skiing unit.",
+    "heading": "News"
   },
   "about": {
-    "title": "About the Ski mountaineering unit",
-    "description": "Ski mountaineering unit within Tehran Climbing School.",
-    "heading": "About the Ski mountaineering unit",
-    "lead": "This is the Ski mountaineering unit of Tehran Climbing School; fields: mountaineering with skis, skiing.",
-    "body1": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
-    "body2": "School overview, specialized units, and the handout library live on the mother site.",
+    "title": "About the Mountain skiing unit",
+    "description": "Mountain skiing unit within Tehran Climbing School.",
+    "heading": "About the Mountain skiing unit",
+    "lead": "This is the Mountain skiing unit of Tehran Climbing School; fields: mountaineering with skis and skiing.",
     "motherAboutLink": "About the school",
-    "libraryLink": "Handout library"
+    "libraryLink": "Handout library",
+    "body": "School overview, specialized units, and the handout library live on the mother site."
   },
   "contact": {
-    "title": "Contact the Ski mountaineering unit",
-    "description": "Sample contact for this unit; school-wide contact is on the mother site.",
+    "title": "Contact the Mountain skiing unit",
+    "description": "Contact the mountain skiing unit; school-wide contact is on the mother site.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
-    "submit": "Submit sample",
-    "success": "Accepted locally (real delivery is not enabled yet).",
+    "submit": "Submit",
+    "success": "Checked locally; delivery is not connected.",
     "emailError": "Enter a valid email.",
     "required": "This field is required.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Real address and phone will appear here after confirmation.",
     "motherContactLead": "For school-wide inquiries, use the mother site contact page.",
     "motherContactLink": "School contact",
     "heading": "Contact the unit",
@@ -134,7 +122,7 @@
     "suite": "School suite",
     "photoCredit": "Hero photo: winter view toward Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "alpine": "Alpine unit",
-    "sport": "Sport climbing unit",
+    "sport": "Rock climbing and sport climbing unit",
     "copyrightPrefix": "© 2026",
     "copyrightAnd": "and",
     "kavehrs": "Kavehrs.com"

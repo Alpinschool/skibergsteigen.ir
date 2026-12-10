@@ -22,13 +22,13 @@ Page views in `src/views/*`; thin stubs under `src/pages/`.
 
 ## Content
 
-`src/data/sample.ts` — all courses, programs, events, reports, news, instructor blurbs marked `sample: true`. Safety copy is general awareness only, not expert-reviewed. No fabricated snow/avalanche conditions. No outside org affiliations.
+`src/data/content.ts` — content lists stay empty until the owner supplies entries. No outside org affiliations.
 
 ## Reused from previous site
 
 - Domain `CNAME`, Google site verification file
 - Damavand winter hero + destination WebP photos (with existing CC attributions)
-- Conceptual destinations (Damavand / Alborz as geography) only as sample framing — no confirmed expedition dates/prices
+- Hero imagery may show geography; no confirmed expedition dates or prices
 
 ## Legacy GitHub Pages publish
 

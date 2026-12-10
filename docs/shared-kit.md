@@ -1,12 +1,12 @@
 # Shared kit usage (skibergsteigen.ir)
 
-Copied from mother site `packages/tcs-shared` (climbingschool.ir rebuild) and adapted for the ski mountaineering unit.
+Copied from mother site `packages/tcs-shared` (climbingschool.ir rebuild) and adapted for the mountain skiing unit.
 
 ## Copied
 
 - `packages/tcs-shared/styles/tokens.css` + `base.css`
 - Locale helpers pattern (`locales.ts`, `i18n/*`)
-- Component patterns: header/footer, language switcher, sample badge, contact form, BaseLayout SEO
+- Component patterns: header/footer, language switcher, contact form, BaseLayout SEO
 
 ## Section adaptations
 

@@ -14,7 +14,7 @@ export const localeMeta: Record<
   de: { dir: "ltr", htmlLang: "de", label: "Deutsch", ogLocale: "de_DE" },
 };
 
-/** Route keys for the ski mountaineering unit site. */
+/** Route keys for the mountain skiing unit site. */
 export const routeKeys = [
   "home",
   "disciplines",
