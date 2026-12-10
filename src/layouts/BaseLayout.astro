@@ -24,7 +24,9 @@ const t = getMessages(locale);
 const meta = localeMeta[locale];
 const canonical = new URL(localePath(locale, route), Astro.site).toString();
 const pageTitle =
-  title === t.meta.siteName ? title : `${title} · ${t.meta.siteName}`;
+  title === t.meta.siteName || title.includes(t.meta.siteName)
+    ? title
+    : `${title} · ${t.meta.siteName}`;
 const ogImage = new URL(
   "/images/hero/damavand-winter-mazandaran-1800.webp",
   Astro.site,
