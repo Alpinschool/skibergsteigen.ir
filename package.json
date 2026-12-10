@@ -12,7 +12,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "publish:static": "npm run build && cp -a dist/. ./"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
