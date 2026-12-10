@@ -2,7 +2,7 @@
 import ContactForm from "../components/ContactForm.astro";
 import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getMessages, type Locale } from "../lib/i18n";
+import { getMessages, motherUrl, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -17,7 +17,11 @@ const t = getMessages(locale);
         {" "}
         {t.contact.placeholderContact}
       </p>
-      <ContactForm t={t} />
+      <p class="tcs-lead">{t.contact.motherContactLead}</p>
+      <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "contact")} rel="noopener noreferrer">{t.contact.motherContactLink}</a>
+      <div style="margin-top: 1.5rem">
+        <ContactForm t={t} />
+      </div>
     </div>
   </section>
 </BaseLayout>

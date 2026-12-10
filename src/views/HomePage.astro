@@ -1,14 +1,12 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { getMessages, localePath, motherUrl, type Locale } from "../lib/i18n";
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
-const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as const;
 const heroAlt =
   locale === "fa"
     ? "نمای زمستانی در مازندران به‌سوی دامنه‌های برفی دماوند"
@@ -49,7 +47,7 @@ const heroAlt =
     <div class="tcs-container">
       <div class="mother-strip">
         <p>{t.mother.blurb}</p>
-        <a class="tcs-btn tcs-btn-ghost" href={t.mother.url} rel="noopener noreferrer">{t.mother.name}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale)} rel="noopener noreferrer">{t.mother.name}</a>
       </div>
     </div>
   </section>
@@ -93,13 +91,8 @@ const heroAlt =
   <section class="tcs-section" aria-labelledby="safety-heading">
     <div class="tcs-container">
       <h2 id="safety-heading">{t.safety.heading}</h2>
-      <p class="tcs-lead">{t.safety.lead}</p>
-      <ul class="safety-list">
-        {t.safety.points.map((point) => (
-          <li><p>{point}</p></li>
-        ))}
-      </ul>
-      <p class="tcs-notice">{t.safety.disclaimer}</p>
+      <p class="tcs-lead">{t.safety.summary}</p>
+      <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "about")} rel="noopener noreferrer">{t.safety.linkLabel}</a>
     </div>
   </section>
 
@@ -107,18 +100,10 @@ const heroAlt =
     <div class="tcs-container">
       <h2 id="values-heading">{t.home.valuesHeading}</h2>
       <p class="tcs-lead">{t.home.valuesLead}</p>
-      <div class="value-list">
-        {
-          valueKeys.map((key) => (
-            <article>
-              <div class="item-meta">
-                <h3>{t.values[key].title}</h3>
-                <SampleBadge t={t} />
-              </div>
-              <p>{t.values[key].example}</p>
-            </article>
-          ))
-        }
+      <p>{t.values.summary}</p>
+      <div class="hero-actions" style="margin-top: 1rem">
+        <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "about")} rel="noopener noreferrer">{t.values.linkLabel}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherUrl(locale, "library")} rel="noopener noreferrer">{t.mother.links.library}</a>
       </div>
     </div>
   </section>
