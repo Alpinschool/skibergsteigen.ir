@@ -1,17 +1,17 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Fachbereich Skibergsteigen · Teheraner Bergsteigerschule",
-    "domainNote": "Skibergsteigen ist der deutsche Fachbegriff für Bergsteigen mit Ski."
+    "siteTagline": "Skibergsteigen-Einheit · Teheraner Bergsteigerschule",
+    "unitName": "Skibergsteigen-Einheit"
   },
   "nav": {
     "home": "Start",
-    "disciplines": "Disziplinen",
+    "disciplines": "Felder",
     "courses": "Kurse",
     "programs": "Programme & Events",
     "reports": "Berichte",
     "news": "News",
-    "about": "Über den Fachbereich",
+    "about": "Über die Einheit",
     "contact": "Kontakt",
     "menu": "Menü",
     "skip": "Zum Inhalt springen",
@@ -20,7 +20,7 @@
   },
   "mother": {
     "name": "Teheraner Bergsteigerschule",
-    "blurb": "Schulüberblick, Fachbereiche und Bibliothek liegen auf der Mutterseite.",
+    "blurb": "Schulüberblick, spezialisierte Einheiten und Bibliothek liegen auf der Mutterseite.",
     "links": {
       "about": "Über die Schule",
       "library": "Handout-Bibliothek",
@@ -31,7 +31,7 @@
   },
   "sample": {
     "badge": "Beispieldaten",
-    "notice": "Dieser Abschnitt enthält klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
+    "notice": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
   },
   "states": {
     "loading": "Wird geladen…",
@@ -40,90 +40,77 @@
     "retry": "Erneut versuchen",
     "noResults": "Keine Treffer für diese Suche."
   },
-  "safety": {
-    "heading": "Sicherheitsbewusstsein",
-    "summary": "Skibergsteigen braucht Planung, Winterurteil und Ausbildung passend zu realen Verhältnissen. Der schulweite Sicherheitsrahmen steht auf der Mutterseite.",
-    "linkLabel": "Praxisnotizen der Schule"
-  },
   "home": {
-    "title": "Skibergsteigen · Fachbereich Skibergsteigen",
-    "description": "Fachbereich Skibergsteigen der Teheraner Bergsteigerschule: Skibergsteigen, Skitouren und Skifahren im Gebirge — Beispielkurse und Tourenprogramme.",
+    "title": "Skibergsteigen · Skibergsteigen-Einheit",
+    "description": "Skibergsteigen-Einheit der Teheraner Bergsteigerschule: Bergsteigen mit Ski, Skifahren — Beispielkurse und Programme.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "Skibergsteigen, Skitouren und Skifahren im Gebirge — Ausbildung, Tourenplanung und verantwortungsvolle Praxis im Wintergelände.",
-    "ctaDisciplines": "Disziplinen",
+    "heroLead": "Bergsteigen mit Ski, Skifahren.",
+    "ctaDisciplines": "Felder",
     "ctaCourses": "Kurse",
     "ctaPrograms": "Programme",
-    "disciplinesHeading": "Drei Hauptfelder",
-    "disciplinesLead": "Dieser Fachbereich konzentriert sich auf Skibergsteigen, Skitouren und Skifahren im Gebirge.",
-    "programsHeading": "Ausbildung und Tourenprogramme",
-    "programsLead": "Kurse, Tourenprogramme und Events des Fachbereichs Skibergsteigen — Beispiele bis zur Bestätigung.",
+    "disciplinesHeading": "Felder der Einheit",
+    "disciplinesLead": "Felder laut Eigentümer-Brief: Bergsteigen mit Ski, Skifahren.",
+    "programsHeading": "Ausbildung und Programme",
+    "programsLead": "Beispielkurse, Programme und Events für diese Einheit — Beispiele bis zur Bestätigung.",
     "valuesHeading": "Werte der Schule",
-    "valuesLead": "Dieser Fachbereich folgt den Werten der Teheraner Bergsteigerschule in Schneeprogrammen; der volle Rahmen steht auf der Mutterseite."
+    "valuesLead": "Der Schulwerte-Rahmen steht auf der Mutterseite."
   },
   "disciplines": {
-    "title": "Skibergsteigen-Disziplinen",
-    "description": "Skibergsteigen, Skitouren und Skifahren im Gebirge im Fachbereich Skibergsteigen — getrennt von Alpin- und Sportkletter-Fachbereichen.",
-    "heading": "Disziplinen des Fachbereichs",
-    "lead": "Nur fachbereichsspezifische Einführung; schulweite Praxisnotizen stehen auf der Mutterseite.",
-    "skiTouring": {
-      "title": "Skitouren",
-      "body": "Bewegen im Gebirge mit Tourenski und Fellen — Routenhandwerk, Planung und Winterfähigkeiten. Breiter als technisches Skibergsteigen."
+    "title": "Felder — Skibergsteigen-Einheit",
+    "description": "Bergsteigen mit Ski, Skifahren.",
+    "heading": "Einführung der Felder",
+    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
+    "mountaineeringWithSkis": {
+      "title": "Bergsteigen mit Ski"
     },
     "skiing": {
-      "title": "Skifahren im Gebirge",
-      "body": "Skifahren im Berggelände mit Fokus auf Kontrolle, Schneelesen und Linienwahl — Ergänzung zur Skibergsteigen-Ausbildung, kein Ersatz dafür."
+      "title": "Skifahren"
     },
-    "skiMountaineering": {
-      "title": "Skibergsteigen",
-      "body": "Aufsteigen und Bewegen im Gebirge mit Ski und Bergausrüstung — winterliche Technik und Routenplanung. Die Marke Skibergsteigen benennt dieses Feld."
-    },
-    "siblingAlpineBlurb": "Wo Skibergsteigen auf alpine Kletterfähigkeiten trifft, weiter im Alpin-Fachbereich.",
-    "siblingAlpineLink": "Disziplinen des Alpin-Fachbereichs"
+    "siblingAlpineBlurb": "Siehe auch:",
+    "siblingAlpineLink": "Alpin-Einheit"
   },
   "courses": {
-    "title": "Skibergsteigen-Kurse",
-    "description": "Beispielkurse Skibergsteigen (ersetzbar) — nicht der schulweite Kurskatalog.",
+    "title": "Kurse — Skibergsteigen-Einheit",
+    "description": "Beispielkurse für diese Einheit (ersetzbar).",
     "heading": "Kurse und Ausbildungsprogramme",
-    "lead": "Die Liste unten ist Beispielinhalt für diesen Fachbereich; Niveau, Termine, Preise und Kapazität sind nicht endgültig.",
+    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "motherCoursesLink": "Schulkurse"
   },
   "programs": {
-    "title": "Skibergsteigen-Programme",
-    "description": "Beispiel-Touren- und Eventprogramme nur für den Fachbereich Skibergsteigen.",
-    "heading": "Tourenprogramme und Events",
-    "lead": "Beispielprogramme zeigen die Ausschreibungsstruktur; Termine, Kapazität, Preise und Durchführungsstatus sind nicht bestätigt.",
+    "title": "Programme — Skibergsteigen-Einheit",
+    "description": "Beispielprogramme und Events für diese Einheit.",
+    "heading": "Programme und Events",
+    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
-    "howToJoinBody": "Fachbereichs-Ausschreibungen nennen hier Ski-Niveau und Ausrüstung, sobald veröffentlicht. Schulweite Teilnahmeschritte stehen auf der Mutterseite.",
-    "howToJoinLink": "Teilnahme auf der Mutterseite",
+    "howToJoinBody": "Ausschreibungen der Einheit erscheinen hier nach Veröffentlichung. Schulweite Teilnahmeschritte stehen auf der Mutterseite.",
+    "howToJoinLink": "Schulprogramme & Teilnahme",
     "events": "Beispiel-Events"
   },
   "reports": {
-    "title": "Skibergsteigen-Berichte",
-    "description": "Beispielstruktur für abgeschlossene Skibergsteigen-Tourberichte.",
+    "title": "Berichte — Skibergsteigen-Einheit",
+    "description": "Beispielstruktur für abgeschlossene Programmberichte dieser Einheit.",
     "heading": "Berichte",
-    "lead": "Berichte erscheinen nach Programmende. Die Einträge unten zeigen nur die Struktur und nennen keine realen Schneeverhältnisse."
+    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
   },
   "news": {
-    "title": "Skibergsteigen-News",
-    "description": "Beispiel-News für den Fachbereich Skibergsteigen.",
+    "title": "News — Skibergsteigen-Einheit",
+    "description": "Beispiel-News für diese Einheit.",
     "heading": "News",
-    "lead": "Bis echte News erscheinen, werden nur Layout und Beispiele gezeigt."
+    "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
   },
   "about": {
-    "title": "Über Skibergsteigen",
-    "description": "Über den Fachbereich Skibergsteigen in der Teheraner Bergsteigerschule.",
-    "heading": "Über den Fachbereich Skibergsteigen",
-    "lead": "Spezialisierter Fachbereich für Skibergsteigen, Skitouren und Skifahren im Gebirge.",
-    "body1": "Skibergsteigen ist der deutsche Fachbegriff für Bergsteigen mit Ski; diese Website verwendet ihn natürlich neben den persischen und englischen Bezeichnungen des Fachbereichs.",
-    "body2": "Die visuelle Identität neigt zu Schnee- und Gletschertönen. Der Schul-Über-uns-Text steht auf der Mutterseite.",
-    "motherAboutLink": "Über die Teheraner Bergsteigerschule",
+    "title": "Über die Skibergsteigen-Einheit",
+    "description": "Skibergsteigen-Einheit in der Teheraner Bergsteigerschule.",
+    "heading": "Über die Skibergsteigen-Einheit",
+    "lead": "Dies ist die Skibergsteigen-Einheit der Teheraner Bergsteigerschule; Felder: Bergsteigen mit Ski, Skifahren.",
+    "body1": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
+    "body2": "Schulüberblick, spezialisierte Einheiten und Bibliothek liegen auf der Mutterseite.",
+    "motherAboutLink": "Über die Schule",
     "libraryLink": "Handout-Bibliothek"
   },
   "contact": {
-    "title": "Kontakt Skibergsteigen",
-    "description": "Beispiel-Kontakt für den Fachbereich Skibergsteigen; Schulkontakt auf der Mutterseite.",
-    "heading": "Kontakt zum Fachbereich",
-    "lead": "Das Formular prüft nur im Browser und ist nicht mit einem Live-Dienst verbunden.",
+    "title": "Kontakt — Skibergsteigen-Einheit",
+    "description": "Beispiel-Kontakt für diese Einheit; Schulkontakt auf der Mutterseite.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
@@ -134,18 +121,20 @@
     "placeholderEmail": "sample@example.com",
     "placeholderContact": "Echte Adresse und Telefonnummer erscheinen hier nach Bestätigung.",
     "motherContactLead": "Für schulweite Anfragen die Kontaktseite der Mutterseite nutzen.",
-    "motherContactLink": "Schulkontakt"
+    "motherContactLink": "Schulkontakt",
+    "heading": "Kontakt zur Einheit",
+    "lead": "Das Formular prüft nur im Browser und ist nicht mit einem Live-Dienst verbunden."
   },
   "values": {
-    "summary": "Naturschutz, reisearmer Impact, Teilhabe, Solidarität und gemeinsame Verantwortung leiten Skibergsteigen-Programme.",
-    "linkLabel": "Schulwerte und Über uns"
+    "summary": "Schulwerte (Naturschutz, reisearmer Impact, Zugänglichkeit, Solidarität, Fairness und gemeinsame Verantwortung) stehen auf der Mutterseite.",
+    "linkLabel": "Über die Schule"
   },
   "footer": {
-    "photoCredit": "Hero-Foto: Winterblick zum Damavand, Māzandarān — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "Mutterseite",
     "suite": "Schul-Suite",
-    "alpine": "Alpin-Fachbereich",
-    "sport": "Fachbereich Sportklettern",
+    "photoCredit": "Hero-Foto: Winterblick zum Damavand, Māzandarān — Alireza Javaheri (CC BY 3.0)",
+    "alpine": "Alpin-Einheit",
+    "sport": "Sportkletter-Einheit",
     "copyrightPrefix": "© 2026",
     "copyrightAnd": "und",
     "kavehrs": "Kavehrs.com"

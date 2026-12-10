@@ -30,7 +30,7 @@ describe("locale routing", () => {
     expect(localeMeta.de.dir).toBe("ltr");
   });
 
-  it("exposes section route keys including disciplines", () => {
+  it("exposes unit route keys including disciplines", () => {
     expect(routeKeys).toContain("disciplines");
     expect(routeKeys).toContain("programs");
     expect(routeKeys).not.toContain("library");
@@ -42,34 +42,55 @@ describe("translation catalogs", () => {
     for (const locale of locales) {
       const messages = getMessages(locale);
       expect(messages.meta.siteName.length).toBeGreaterThan(0);
+      expect(messages.meta.unitName.length).toBeGreaterThan(0);
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
       expect(messages.sample.badge.length).toBeGreaterThan(0);
       expect(messages.mother.name.length).toBeGreaterThan(0);
-      expect(messages.safety.summary.length).toBeGreaterThan(0);
-      expect(messages.disciplines.skiMountaineering.title.length).toBeGreaterThan(0);
-      expect(messages.disciplines.skiTouring.title.length).toBeGreaterThan(0);
+      expect(messages.disciplines.mountaineeringWithSkis.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.skiing.title.length).toBeGreaterThan(0);
+      expect(
+        (messages.disciplines as { skiTouring?: unknown }).skiTouring,
+      ).toBeUndefined();
     }
   });
 
-  it("uses Skibergsteigen naming and glossary structure words", () => {
-    expect(getMessages("de").meta.siteName).toBe("Skibergsteigen");
-    expect(getMessages("en").meta.siteName).toBe("Skibergsteigen");
-    expect(getMessages("fa").meta.siteName).toContain("اسکی");
-    expect(getMessages("fa").meta.siteTagline).toContain("بخش");
-    expect(getMessages("fa").meta.siteTagline).not.toContain("واحد");
-    expect(getMessages("en").meta.siteTagline.toLowerCase()).toContain("section");
-    expect(getMessages("en").meta.siteTagline.toLowerCase()).not.toContain("unit");
-    expect(getMessages("ar").meta.siteTagline).toContain("قسم");
-    expect(getMessages("ar").meta.siteTagline).not.toContain("وحدة");
-    expect(getMessages("fr").meta.siteTagline.toLowerCase()).toContain("section");
-    expect(getMessages("fr").meta.siteTagline.toLowerCase()).not.toContain("unité");
-    expect(getMessages("de").meta.siteTagline).toContain("Fachbereich");
-    expect(getMessages("en").disciplines.skiTouring.title).toBe("Ski touring");
-    expect(getMessages("en").disciplines.skiMountaineering.title).toBe("Ski mountaineering");
-    expect(getMessages("fa").disciplines.skiTouring.title).toBe("اسکی‌تورینگ");
-    expect(getMessages("fa").disciplines.skiMountaineering.title).toBe("کوه‌نوردی با اسکی");
-    expect(getMessages("fr").disciplines.skiTouring.title).toBe("Ski de randonnée");
-    expect(getMessages("fr").disciplines.skiMountaineering.title).toBe("Ski-alpinisme");
+  it("uses brief-wording unit names and exact fields", () => {
+    expect(getMessages("fa").meta.unitName).toBe("واحد کوهنوردی با اسکی");
+    expect(getMessages("en").meta.unitName).toBe("Ski mountaineering unit");
+    expect(getMessages("ar").meta.unitName).toBe("وحدة تسلق الجبال بالتزلج");
+    expect(getMessages("fr").meta.unitName).toBe("unité de ski-alpinisme");
+    expect(getMessages("de").meta.unitName).toBe("Skibergsteigen-Einheit");
+
+    expect(getMessages("fa").meta.siteTagline).toContain("واحد");
+    expect(getMessages("fa").meta.siteTagline).not.toContain("بخش");
+    expect(getMessages("en").meta.siteTagline.toLowerCase()).toContain("unit");
+    expect(getMessages("en").meta.siteTagline.toLowerCase()).not.toContain("section");
+    expect(getMessages("ar").meta.siteTagline).toContain("وحدة");
+    expect(getMessages("ar").meta.siteTagline).not.toContain("قسم");
+    expect(getMessages("fr").meta.siteTagline.toLowerCase()).toContain("unité");
+    expect(getMessages("de").meta.siteTagline).toContain("Einheit");
+    expect(getMessages("de").meta.siteTagline).not.toContain("Fachbereich");
+
+    expect(getMessages("en").disciplines.mountaineeringWithSkis.title).toBe(
+      "mountaineering with skis",
+    );
+    expect(getMessages("en").disciplines.skiing.title).toBe("skiing");
+    expect(getMessages("fa").disciplines.mountaineeringWithSkis.title).toBe(
+      "کوهنوردی با اسکی",
+    );
+    expect(getMessages("fa").disciplines.skiing.title).toBe("اسکی");
+    expect(getMessages("fr").disciplines.mountaineeringWithSkis.title).toBe(
+      "ski-alpinisme",
+    );
+    expect(getMessages("fr").disciplines.skiing.title).toBe("ski");
+    expect(getMessages("de").disciplines.mountaineeringWithSkis.title).toBe(
+      "Bergsteigen mit Ski",
+    );
+    expect(getMessages("de").disciplines.skiing.title).toBe("Skifahren");
+
+    expect(getMessages("en").footer.alpine).toBe("Alpine unit");
+    expect(getMessages("en").footer.sport).toBe("Sport climbing unit");
+    expect(getMessages("fa").footer.alpine).toBe("واحد آلپی");
+    expect(getMessages("fa").footer.sport).toBe("واحد سنگ‌نوردی ورزشی");
   });
 });
