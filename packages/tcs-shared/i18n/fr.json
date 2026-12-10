@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "siteName": "Skibergsteigen",
+    "siteTagline": "Unité ski-alpinisme · École d’escalade de Téhéran",
+    "domainNote": "Skibergsteigen est le terme allemand courant pour le ski-alpinisme."
+  },
+  "nav": {
+    "home": "Accueil",
+    "disciplines": "Disciplines",
+    "courses": "Cours",
+    "programs": "Programmes et événements",
+    "reports": "Comptes rendus",
+    "news": "Actualités",
+    "about": "À propos de l’unité",
+    "contact": "Contact",
+    "menu": "Menu",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "mother": "École d’escalade de Téhéran"
+  },
+  "mother": {
+    "name": "École d’escalade de Téhéran",
+    "url": "https://climbingschool.ir",
+    "blurb": "Retour au site mère pour la présentation de l’école, des unités spécialisées et de la bibliothèque de fascicules."
+  },
+  "sample": {
+    "badge": "Données exemples",
+    "notice": "Cette section utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
+  },
+  "states": {
+    "loading": "Chargement…",
+    "empty": "Rien à afficher pour le moment.",
+    "error": "Échec du chargement.",
+    "retry": "Réessayer",
+    "noResults": "Aucun résultat pour cette recherche."
+  },
+  "safety": {
+    "heading": "Sensibilisation à la sécurité (générale)",
+    "lead": "Le ski-alpinisme et le ski de montagne demandent planification, compétences et jugement sur les conditions. Ce texte est une sensibilisation générale uniquement — il ne remplace ni une formation en présentiel, ni une évaluation locale, ni un conseil spécialisé.",
+    "points": [
+      "Suivez neige, avalanche et météo auprès de sources locales fiables ; ce site ne publie pas de conditions réelles.",
+      "Adaptez itinéraire, timing et matériel au niveau réel du groupe et gardez une marge de sécurité.",
+      "Faire demi-tour fait partie du métier ; ne placez pas le programme ou la pression du groupe au-dessus de la sécurité."
+    ],
+    "disclaimer": "Ces notes ne sont pas relues par un expert ; cadre de sensibilisation générale seulement."
+  },
+  "home": {
+    "title": "Skibergsteigen",
+    "description": "Unité ski-alpinisme de l’École d’escalade de Téhéran : formation, programmes de randonnée et pratique responsable en montagne enneigée.",
+    "heroTitle": "Skibergsteigen",
+    "heroLead": "Ski-alpinisme et ski de montagne — formation, planification de randonnées et pratique responsable en terrain hivernal.",
+    "ctaDisciplines": "Disciplines",
+    "ctaCourses": "Cours",
+    "ctaPrograms": "Programmes",
+    "disciplinesHeading": "Deux champs principaux",
+    "disciplinesLead": "Cette unité se concentre sur l’alpinisme à skis et le ski de montagne, tout en restant cohérente avec le site mère.",
+    "programsHeading": "Formation et programmes de randonnée",
+    "programsLead": "Au-delà des cours, l’unité présente programmes et événements liés au Skibergsteigen.",
+    "valuesHeading": "Valeurs que nous pratiquons",
+    "valuesLead": "Nous illustrons les valeurs par des exemples concrets dans les programmes neige — pas seulement par des slogans."
+  },
+  "disciplines": {
+    "title": "Disciplines",
+    "description": "Domaines de l’unité Skibergsteigen : ski-alpinisme et ski de montagne.",
+    "heading": "Disciplines de l’unité",
+    "lead": "Le texte ci-dessous est un cadre d’introduction ; les détails techniques opérationnels restent exemples jusqu’à confirmation.",
+    "skiTouring": {
+      "title": "Ski-alpinisme / randonnée à ski",
+      "body": "Se déplacer et grimper en montagne avec skis de randonnée, peaux et matériel d’alpinisme — itinéraire, planification et compétences hivernales."
+    },
+    "skiing": {
+      "title": "Ski de montagne",
+      "body": "Ski en terrain montagneux avec accent sur le contrôle, la lecture de la neige et le choix de ligne — complémentaire à la formation Skibergsteigen, pas un substitut."
+    }
+  },
+  "courses": {
+    "title": "Cours et programmes éducatifs",
+    "description": "Cours Skibergsteigen exemples (remplaçables).",
+    "heading": "Cours et programmes éducatifs",
+    "lead": "La liste ci-dessous est un exemple ; niveau, dates, prix et capacité ne sont pas définitifs."
+  },
+  "programs": {
+    "title": "Programmes et événements",
+    "description": "Programmes de randonnée, courses et événements exemples pour l’unité Skibergsteigen.",
+    "heading": "Programmes de randonnée et événements",
+    "lead": "Les programmes exemples illustrent la structure d’appel ; dates, capacité, prix et statut d’exécution ne sont pas confirmés.",
+    "howToJoin": "Comment rejoindre un programme",
+    "howToJoinBody": "Lorsqu’un appel réel sera publié, prérequis, niveau technique et capacité apparaîtront ici. Pour l’instant seul un chemin de contact exemple est montré.",
+    "events": "Événements exemples"
+  },
+  "reports": {
+    "title": "Comptes rendus",
+    "description": "Structure exemple pour les comptes rendus de randonnées Skibergsteigen terminées.",
+    "heading": "Comptes rendus",
+    "lead": "Les comptes rendus paraissent après la fin des programmes. Les éléments ci-dessous illustrent seulement la structure et n’énoncent pas de conditions de neige réelles."
+  },
+  "news": {
+    "title": "Actualités",
+    "description": "Actualités et mises à jour exemples pour l’unité Skibergsteigen.",
+    "heading": "Actualités",
+    "lead": "Jusqu’à la publication d’actualités réelles, seuls la mise en page et des éléments exemples apparaissent."
+  },
+  "about": {
+    "title": "À propos de l’unité",
+    "description": "Place de l’unité Skibergsteigen au sein de l’École d’escalade de Téhéran.",
+    "heading": "À propos de l’unité Skibergsteigen",
+    "lead": "Unité spécialisée de l’École d’escalade de Téhéran pour le ski-alpinisme et le ski de montagne.",
+    "body1": "Skibergsteigen est le terme allemand pour le ski-alpinisme ; ce site l’emploie naturellement aux côtés des noms persan et anglais de l’unité.",
+    "body2": "Design et UX restent cohérents avec le site mère ; l’identité visuelle penche vers tons neige et glacier. Les détails opérationnels restent exemples jusqu’à confirmation."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Chemin de contact exemple jusqu’à confirmation des détails de l’unité Skibergsteigen.",
+    "heading": "Contacter l’unité",
+    "lead": "Le formulaire ne valide que côté navigateur et n’est pas relié à un service réel.",
+    "name": "Nom",
+    "email": "E-mail",
+    "message": "Message",
+    "submit": "Envoyer (exemple)",
+    "success": "Accepté localement (l’envoi réel n’est pas encore activé).",
+    "emailError": "Saisissez un e-mail valide.",
+    "required": "Ce champ est obligatoire.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Adresse et téléphone réels apparaîtront ici après confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protéger la nature",
+      "example": "Chaque appel de randonnée exemple inclut un guide de conduite en terrain neigeux et un plan déchets."
+    },
+    "travel": {
+      "title": "Voyage à faible impact",
+      "example": "Les programmes examinent l’impact du voyage, du camp et du matériel d’hiver et privilégient les options moins impactantes."
+    },
+    "access": {
+      "title": "Accessibilité et inclusion",
+      "example": "Prérequis, niveau de ski et listes de matériel sont rédigés clairement pour que des participants divers puissent décider."
+    },
+    "solidarity": {
+      "title": "Solidarité et respect",
+      "example": "Travailler avec les communautés locales d’itinéraire et respecter la culture d’accueil fait partie de la checklist d’exécution."
+    },
+    "fairness": {
+      "title": "Équité et responsabilité partagée",
+      "example": "Capacité, coûts et rôles exemples sont énoncés ouvertement ; l’apprentissage collectif fait partie du bilan."
+    }
+  },
+  "footer": {
+    "rights": "Skibergsteigen · École d’escalade de Téhéran",
+    "photoCredit": "Photo héro : vue d’hiver vers le Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
+    "motherLink": "Site mère"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "heading": "404",
+    "lead": "Ce chemin n’existe pas ou a été déplacé.",
+    "home": "Retour à l’accueil"
+  }
+}

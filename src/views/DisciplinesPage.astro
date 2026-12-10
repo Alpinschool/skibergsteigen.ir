@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getMessages, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="disciplines" title={t.disciplines.title} description={t.disciplines.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.disciplines.heading}</h1>
+      <p class="tcs-lead">{t.disciplines.lead}</p>
+      <div class="tcs-grid-3" style="margin-top: 1.5rem">
+        <article class="tcs-card discipline-block">
+          <h2>{t.disciplines.skiTouring.title}</h2>
+          <p class="tcs-lead">{t.disciplines.skiTouring.body}</p>
+        </article>
+        <article class="tcs-card discipline-block">
+          <h2>{t.disciplines.skiing.title}</h2>
+          <p class="tcs-lead">{t.disciplines.skiing.body}</p>
+        </article>
+      </div>
+      <div style="margin-top: 2rem">
+        <h2>{t.safety.heading}</h2>
+        <p class="tcs-lead">{t.safety.lead}</p>
+        <ul class="safety-list">
+          {t.safety.points.map((point) => (
+            <li><p>{point}</p></li>
+          ))}
+        </ul>
+        <p class="tcs-notice">{t.safety.disclaimer}</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
