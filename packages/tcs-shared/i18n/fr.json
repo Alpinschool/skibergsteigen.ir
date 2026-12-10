@@ -141,12 +141,14 @@
     "linkLabel": "Valeurs et à propos de l’école"
   },
   "footer": {
-    "rights": "Skibergsteigen · École de montagne de Téhéran",
     "photoCredit": "Photo héro : vue d’hiver vers le Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "Site mère",
     "suite": "Suite de l’école",
     "alpine": "Section alpine",
-    "sport": "Section d’escalade sportive"
+    "sport": "Section d’escalade sportive",
+    "copyrightPrefix": "© 2026",
+    "copyrightAnd": "et",
+    "kavehrs": "Kavehrs.com"
   },
   "notFound": {
     "title": "Page introuvable",

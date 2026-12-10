@@ -141,12 +141,14 @@
     "linkLabel": "Schulwerte und Über uns"
   },
   "footer": {
-    "rights": "Skibergsteigen · Teheraner Bergsteigerschule",
     "photoCredit": "Hero-Foto: Winterblick zum Damavand, Māzandarān — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "Mutterseite",
     "suite": "Schul-Suite",
     "alpine": "Alpin-Fachbereich",
-    "sport": "Fachbereich Sportklettern"
+    "sport": "Fachbereich Sportklettern",
+    "copyrightPrefix": "© 2026",
+    "copyrightAnd": "und",
+    "kavehrs": "Kavehrs.com"
   },
   "notFound": {
     "title": "Seite nicht gefunden",
