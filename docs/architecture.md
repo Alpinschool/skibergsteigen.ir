@@ -29,3 +29,15 @@ Page views in `src/views/*`; thin stubs under `src/pages/`.
 - Domain `CNAME`, Google site verification file
 - Damavand winter hero + destination WebP photos (with existing CC attributions)
 - Conceptual destinations (Damavand / Alborz as geography) only as sample framing — no confirmed expedition dates/prices
+
+## Legacy GitHub Pages publish
+
+Repository Settings currently use **legacy** Pages (`main` `/`). The GitHub App token cannot change Pages `build_type` or custom domain via API.
+
+To keep `skibergsteigen.ir` attached without Settings clicks:
+
+1. Astro builds to `dist/`
+2. `scripts/sync-static-root.sh` copies `dist/` to the repository root
+3. Root `.nojekyll` skips Jekyll; root `CNAME` attaches the custom domain on legacy Pages
+
+Source (`src/`, `packages/`, etc.) remains on `main` for development. Prefer `npm run build` then sync before publishing.
