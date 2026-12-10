@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Ski mountaineering unit · Tehran Climbing School",
-    "unitName": "Ski mountaineering unit"
+    "siteTagline": "Mountain skiing unit · Tehran Climbing School",
+    "unitName": "Mountain skiing unit"
   },
   "nav": {
     "home": "Home",
@@ -41,23 +41,23 @@
     "noResults": "No results match this search."
   },
   "home": {
-    "title": "Skibergsteigen · Ski mountaineering unit",
-    "description": "Ski mountaineering unit of Tehran Climbing School: mountaineering with skis, skiing — sample courses and programs.",
+    "title": "Skibergsteigen · Mountain skiing unit",
+    "description": "Mountain skiing unit of Tehran Climbing School: mountaineering with skis and skiing — sample courses and programs.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "mountaineering with skis, skiing.",
+    "heroLead": "mountaineering with skis and skiing.",
     "ctaDisciplines": "Fields",
     "ctaCourses": "Courses",
     "ctaPrograms": "Programs",
     "disciplinesHeading": "Unit fields",
-    "disciplinesLead": "Fields as in the owner brief: mountaineering with skis, skiing.",
+    "disciplinesLead": "Fields as in the owner brief: mountaineering with skis and skiing.",
     "programsHeading": "Training and programs",
     "programsLead": "Sample courses, programs, and events for this unit — sample until confirmed.",
     "valuesHeading": "School values",
     "valuesLead": "School values framing lives on the mother site."
   },
   "disciplines": {
-    "title": "Ski mountaineering unit fields",
-    "description": "mountaineering with skis, skiing.",
+    "title": "Mountain skiing unit fields",
+    "description": "mountaineering with skis and skiing.",
     "heading": "Introduction of fields",
     "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
     "mountaineeringWithSkis": {
@@ -70,14 +70,14 @@
     "siblingAlpineLink": "Alpine unit"
   },
   "courses": {
-    "title": "Ski mountaineering unit courses",
+    "title": "Mountain skiing unit courses",
     "description": "Sample courses for this unit (replaceable).",
     "heading": "Courses and educational programs",
     "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
     "motherCoursesLink": "School courses"
   },
   "programs": {
-    "title": "Ski mountaineering unit programs",
+    "title": "Mountain skiing unit programs",
     "description": "Sample programs and events for this unit.",
     "heading": "Programs and events",
     "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
@@ -87,29 +87,29 @@
     "events": "Sample events"
   },
   "reports": {
-    "title": "Ski mountaineering unit reports",
+    "title": "Mountain skiing unit reports",
     "description": "Sample structure for completed program reports of this unit.",
     "heading": "Reports",
     "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed."
   },
   "news": {
-    "title": "Ski mountaineering unit news",
+    "title": "Mountain skiing unit news",
     "description": "Sample news for this unit.",
     "heading": "News",
     "lead": "This unit uses clearly marked, replaceable sample content and is not final until confirmed."
   },
   "about": {
-    "title": "About the Ski mountaineering unit",
-    "description": "Ski mountaineering unit within Tehran Climbing School.",
-    "heading": "About the Ski mountaineering unit",
-    "lead": "This is the Ski mountaineering unit of Tehran Climbing School; fields: mountaineering with skis, skiing.",
+    "title": "About the Mountain skiing unit",
+    "description": "Mountain skiing unit within Tehran Climbing School.",
+    "heading": "About the Mountain skiing unit",
+    "lead": "This is the Mountain skiing unit of Tehran Climbing School; fields: mountaineering with skis and skiing.",
     "body1": "This unit uses clearly marked, replaceable sample content and is not final until confirmed.",
     "body2": "School overview, specialized units, and the handout library live on the mother site.",
     "motherAboutLink": "About the school",
     "libraryLink": "Handout library"
   },
   "contact": {
-    "title": "Contact the Ski mountaineering unit",
+    "title": "Contact the Mountain skiing unit",
     "description": "Sample contact for this unit; school-wide contact is on the mother site.",
     "name": "Name",
     "email": "Email",
@@ -134,7 +134,7 @@
     "suite": "School suite",
     "photoCredit": "Hero photo: winter view toward Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "alpine": "Alpine unit",
-    "sport": "Sport climbing unit",
+    "sport": "Rock climbing and sport climbing unit",
     "copyrightPrefix": "© 2026",
     "copyrightAnd": "and",
     "kavehrs": "Kavehrs.com"

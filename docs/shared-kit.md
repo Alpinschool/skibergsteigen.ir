@@ -1,6 +1,6 @@
 # Shared kit usage (skibergsteigen.ir)
 
-Copied from mother site `packages/tcs-shared` (climbingschool.ir rebuild) and adapted for the ski mountaineering unit.
+Copied from mother site `packages/tcs-shared` (climbingschool.ir rebuild) and adapted for the mountain skiing unit.
 
 ## Copied
 

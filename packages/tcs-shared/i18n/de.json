@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "Skibergsteigen-Einheit · Teheraner Bergsteigerschule",
-    "unitName": "Skibergsteigen-Einheit"
+    "siteTagline": "Bergski-Einheit · Teheraner Bergsteigerschule",
+    "unitName": "Bergski-Einheit"
   },
   "nav": {
     "home": "Start",
@@ -41,23 +41,23 @@
     "noResults": "Keine Treffer für diese Suche."
   },
   "home": {
-    "title": "Skibergsteigen · Skibergsteigen-Einheit",
-    "description": "Skibergsteigen-Einheit der Teheraner Bergsteigerschule: Bergsteigen mit Ski, Skifahren — Beispielkurse und Programme.",
+    "title": "Skibergsteigen · Bergski-Einheit",
+    "description": "Bergski-Einheit der Teheraner Bergsteigerschule: Bergsteigen mit Ski und Skifahren — Beispielkurse und Programme.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "Bergsteigen mit Ski, Skifahren.",
+    "heroLead": "Bergsteigen mit Ski und Skifahren.",
     "ctaDisciplines": "Felder",
     "ctaCourses": "Kurse",
     "ctaPrograms": "Programme",
     "disciplinesHeading": "Felder der Einheit",
-    "disciplinesLead": "Felder laut Eigentümer-Brief: Bergsteigen mit Ski, Skifahren.",
+    "disciplinesLead": "Felder laut Eigentümer-Brief: Bergsteigen mit Ski und Skifahren.",
     "programsHeading": "Ausbildung und Programme",
     "programsLead": "Beispielkurse, Programme und Events für diese Einheit — Beispiele bis zur Bestätigung.",
     "valuesHeading": "Werte der Schule",
     "valuesLead": "Der Schulwerte-Rahmen steht auf der Mutterseite."
   },
   "disciplines": {
-    "title": "Felder — Skibergsteigen-Einheit",
-    "description": "Bergsteigen mit Ski, Skifahren.",
+    "title": "Felder — Bergski-Einheit",
+    "description": "Bergsteigen mit Ski und Skifahren.",
     "heading": "Einführung der Felder",
     "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "mountaineeringWithSkis": {
@@ -70,14 +70,14 @@
     "siblingAlpineLink": "Alpin-Einheit"
   },
   "courses": {
-    "title": "Kurse — Skibergsteigen-Einheit",
+    "title": "Kurse — Bergski-Einheit",
     "description": "Beispielkurse für diese Einheit (ersetzbar).",
     "heading": "Kurse und Ausbildungsprogramme",
     "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "motherCoursesLink": "Schulkurse"
   },
   "programs": {
-    "title": "Programme — Skibergsteigen-Einheit",
+    "title": "Programme — Bergski-Einheit",
     "description": "Beispielprogramme und Events für diese Einheit.",
     "heading": "Programme und Events",
     "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
@@ -87,29 +87,29 @@
     "events": "Beispiel-Events"
   },
   "reports": {
-    "title": "Berichte — Skibergsteigen-Einheit",
+    "title": "Berichte — Bergski-Einheit",
     "description": "Beispielstruktur für abgeschlossene Programmberichte dieser Einheit.",
     "heading": "Berichte",
     "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
   },
   "news": {
-    "title": "News — Skibergsteigen-Einheit",
+    "title": "News — Bergski-Einheit",
     "description": "Beispiel-News für diese Einheit.",
     "heading": "News",
     "lead": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig."
   },
   "about": {
-    "title": "Über die Skibergsteigen-Einheit",
-    "description": "Skibergsteigen-Einheit in der Teheraner Bergsteigerschule.",
-    "heading": "Über die Skibergsteigen-Einheit",
-    "lead": "Dies ist die Skibergsteigen-Einheit der Teheraner Bergsteigerschule; Felder: Bergsteigen mit Ski, Skifahren.",
+    "title": "Über die Bergski-Einheit",
+    "description": "Bergski-Einheit in der Teheraner Bergsteigerschule.",
+    "heading": "Über die Bergski-Einheit",
+    "lead": "Dies ist die Bergski-Einheit der Teheraner Bergsteigerschule; Felder: Bergsteigen mit Ski und Skifahren.",
     "body1": "Diese Einheit verwendet klar markierte, ersetzbare Beispieldaten und ist bis zur Bestätigung nicht endgültig.",
     "body2": "Schulüberblick, spezialisierte Einheiten und Bibliothek liegen auf der Mutterseite.",
     "motherAboutLink": "Über die Schule",
     "libraryLink": "Handout-Bibliothek"
   },
   "contact": {
-    "title": "Kontakt — Skibergsteigen-Einheit",
+    "title": "Kontakt — Bergski-Einheit",
     "description": "Beispiel-Kontakt für diese Einheit; Schulkontakt auf der Mutterseite.",
     "name": "Name",
     "email": "E-Mail",
@@ -134,7 +134,7 @@
     "suite": "Schul-Suite",
     "photoCredit": "Hero-Foto: Winterblick zum Damavand, Māzandarān — Alireza Javaheri (CC BY 3.0)",
     "alpine": "Alpin-Einheit",
-    "sport": "Sportkletter-Einheit",
+    "sport": "Einheit für Felsklettern und Sportklettern",
     "copyrightPrefix": "© 2026",
     "copyrightAnd": "und",
     "kavehrs": "Kavehrs.com"

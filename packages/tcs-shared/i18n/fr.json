@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Skibergsteigen",
-    "siteTagline": "unité de ski-alpinisme · École de montagne de Téhéran",
-    "unitName": "unité de ski-alpinisme"
+    "siteTagline": "unité de ski de montagne · École de montagne de Téhéran",
+    "unitName": "unité de ski de montagne"
   },
   "nav": {
     "home": "Accueil",
@@ -41,27 +41,27 @@
     "noResults": "Aucun résultat pour cette recherche."
   },
   "home": {
-    "title": "Skibergsteigen · unité de ski-alpinisme",
-    "description": "unité de ski-alpinisme de École de montagne de Téhéran : ski-alpinisme, ski — cours et programmes exemples.",
+    "title": "Skibergsteigen · unité de ski de montagne",
+    "description": "unité de ski de montagne de École de montagne de Téhéran : alpinisme à skis et ski — cours et programmes exemples.",
     "heroTitle": "Skibergsteigen",
-    "heroLead": "ski-alpinisme, ski.",
+    "heroLead": "alpinisme à skis et ski.",
     "ctaDisciplines": "Domaines",
     "ctaCourses": "Cours",
     "ctaPrograms": "Programmes",
     "disciplinesHeading": "Domaines de l’unité",
-    "disciplinesLead": "Domaines selon le brief du propriétaire : ski-alpinisme, ski.",
+    "disciplinesLead": "Domaines selon le brief du propriétaire : alpinisme à skis et ski.",
     "programsHeading": "Formation et programmes",
     "programsLead": "Cours, programmes et événements exemples pour cette unité — exemples jusqu’à confirmation.",
     "valuesHeading": "Valeurs de l’école",
     "valuesLead": "Le cadrage des valeurs de l’école est sur le site mère."
   },
   "disciplines": {
-    "title": "Domaines — unité de ski-alpinisme",
-    "description": "ski-alpinisme, ski.",
+    "title": "Domaines — unité de ski de montagne",
+    "description": "alpinisme à skis et ski.",
     "heading": "Présentation des domaines",
     "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
     "mountaineeringWithSkis": {
-      "title": "ski-alpinisme"
+      "title": "alpinisme à skis"
     },
     "skiing": {
       "title": "ski"
@@ -70,14 +70,14 @@
     "siblingAlpineLink": "unité alpine"
   },
   "courses": {
-    "title": "Cours — unité de ski-alpinisme",
+    "title": "Cours — unité de ski de montagne",
     "description": "Cours exemples pour cette unité (remplaçables).",
     "heading": "Cours et programmes éducatifs",
     "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
     "motherCoursesLink": "Cours de l’école"
   },
   "programs": {
-    "title": "Programmes — unité de ski-alpinisme",
+    "title": "Programmes — unité de ski de montagne",
     "description": "Programmes et événements exemples pour cette unité.",
     "heading": "Programmes et événements",
     "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
@@ -87,29 +87,29 @@
     "events": "Événements exemples"
   },
   "reports": {
-    "title": "Comptes rendus — unité de ski-alpinisme",
+    "title": "Comptes rendus — unité de ski de montagne",
     "description": "Structure exemple pour les comptes rendus de programmes terminés de cette unité.",
     "heading": "Comptes rendus",
     "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
   },
   "news": {
-    "title": "Actualités — unité de ski-alpinisme",
+    "title": "Actualités — unité de ski de montagne",
     "description": "Actualités exemples pour cette unité.",
     "heading": "Actualités",
     "lead": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation."
   },
   "about": {
-    "title": "À propos de l’unité de ski-alpinisme",
-    "description": "unité de ski-alpinisme au sein de École de montagne de Téhéran.",
-    "heading": "À propos de l’unité de ski-alpinisme",
-    "lead": "Voici l’unité de ski-alpinisme de École de montagne de Téhéran ; domaines : ski-alpinisme, ski.",
+    "title": "À propos de l’unité de ski de montagne",
+    "description": "unité de ski de montagne au sein de École de montagne de Téhéran.",
+    "heading": "À propos de l’unité de ski de montagne",
+    "lead": "Voici l’unité de ski de montagne de École de montagne de Téhéran ; domaines : alpinisme à skis et ski.",
     "body1": "Cette unité utilise un contenu clairement marqué comme exemple et remplaçable ; rien n’est définitif avant confirmation.",
     "body2": "Présentation de l’école, unités spécialisées et bibliothèque de fascicules sur le site mère.",
     "motherAboutLink": "À propos de l’école",
     "libraryLink": "Bibliothèque de fascicules"
   },
   "contact": {
-    "title": "Contact — unité de ski-alpinisme",
+    "title": "Contact — unité de ski de montagne",
     "description": "Contact exemple pour cette unité ; le contact école est sur le site mère.",
     "name": "Nom",
     "email": "E-mail",
@@ -134,7 +134,7 @@
     "suite": "Suite de l’école",
     "photoCredit": "Photo héro : vue d’hiver vers le Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "alpine": "unité alpine",
-    "sport": "unité d’escalade sportive",
+    "sport": "unité d’escalade et d’escalade sportive",
     "copyrightPrefix": "© 2026",
     "copyrightAnd": "et",
     "kavehrs": "Kavehrs.com"
