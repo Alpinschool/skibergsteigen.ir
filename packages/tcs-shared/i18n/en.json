@@ -141,12 +141,14 @@
     "linkLabel": "School values and about"
   },
   "footer": {
-    "rights": "Skibergsteigen · Tehran Climbing School",
     "photoCredit": "Hero photo: winter view toward Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "Mother site",
     "suite": "School suite",
     "alpine": "Alpine section",
-    "sport": "Sport climbing section"
+    "sport": "Sport climbing section",
+    "copyrightPrefix": "© 2026",
+    "copyrightAnd": "and",
+    "kavehrs": "Kavehrs.com"
   },
   "notFound": {
     "title": "Page not found",

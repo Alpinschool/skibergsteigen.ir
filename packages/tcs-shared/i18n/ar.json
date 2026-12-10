@@ -141,12 +141,14 @@
     "linkLabel": "قيم المدرسة وعنها"
   },
   "footer": {
-    "rights": "Skibergsteigen · مدرسة طهران للجبال",
     "photoCredit": "صورة البطل: منظر شتوي نحو دماوند، مازندران — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "الموقع الأم",
     "suite": "مجموعة المدرسة",
     "alpine": "القسم الألبي",
-    "sport": "قسم التسلق الرياضي"
+    "sport": "قسم التسلق الرياضي",
+    "copyrightPrefix": "© 2026",
+    "copyrightAnd": "و",
+    "kavehrs": "Kavehrs.com"
   },
   "notFound": {
     "title": "الصفحة غير موجودة",

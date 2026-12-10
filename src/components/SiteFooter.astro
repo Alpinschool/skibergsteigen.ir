@@ -12,7 +12,7 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
-const year = new Date().getFullYear();
+const kavehrsUrl = "https://www.kavehrs.com";
 ---
 <footer class="footer">
   <div class="tcs-container grid">
@@ -56,7 +56,12 @@ const year = new Date().getFullYear();
           <a href={sportUrl(locale)} rel="noopener noreferrer">{t.footer.sport}</a>
         </li>
       </ul>
-      <p class="muted" style="margin-top: 1rem">© {year} {t.footer.rights}</p>
+      <p class="muted copyright" style="margin-top: 1rem">
+        {t.footer.copyrightPrefix}{" "}
+        <a href={motherUrl(locale)} rel="noopener noreferrer">{t.mother.name}</a>
+        {" "}{t.footer.copyrightAnd}{" "}
+        <a href={kavehrsUrl} rel="noopener noreferrer">{t.footer.kavehrs}</a>
+      </p>
       <p class="muted small">
         {t.footer.photoCredit} —
         <a

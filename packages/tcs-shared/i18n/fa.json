@@ -141,12 +141,14 @@
     "linkLabel": "ارزش‌ها و درباره مدرسه"
   },
   "footer": {
-    "rights": "اسکی‌برگ‌اشتایگن · مدرسه کوهنوردی تهران",
     "photoCredit": "عکس قهرمان: نمای زمستانی به‌سوی دماوند، مازندران — Alireza Javaheri (CC BY 3.0)",
     "motherLink": "سایت مادر",
     "suite": "مجموعه مدرسه",
     "alpine": "بخش آلپی",
-    "sport": "بخش صعودهای ورزشی"
+    "sport": "بخش صعودهای ورزشی",
+    "copyrightPrefix": "© 2026",
+    "copyrightAnd": "و",
+    "kavehrs": "Kavehrs.com"
   },
   "notFound": {
     "title": "صفحه پیدا نشد",

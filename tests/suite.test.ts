@@ -63,6 +63,9 @@ describe("suite config", () => {
       expect(t.programs.howToJoinLink.length).toBeGreaterThan(0);
       expect(t.footer.alpine.length).toBeGreaterThan(0);
       expect(t.footer.sport.length).toBeGreaterThan(0);
+      expect(t.footer.copyrightPrefix).toBe("© 2026");
+      expect(t.footer.kavehrs).toBe("Kavehrs.com");
+      expect(t.footer.copyrightAnd.length).toBeGreaterThan(0);
       expect(t.home.title.toLowerCase()).toContain(
         locale === "fa" ? "اسکی" : locale === "ar" ? "سكي" : "skibergsteigen",
       );
