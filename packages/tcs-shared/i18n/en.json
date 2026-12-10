@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "siteName": "Skibergsteigen",
+    "siteTagline": "Ski mountaineering unit · Tehran Climbing School",
+    "domainNote": "Skibergsteigen is the German word commonly used for ski mountaineering."
+  },
+  "nav": {
+    "home": "Home",
+    "disciplines": "Disciplines",
+    "courses": "Courses",
+    "programs": "Programs & events",
+    "reports": "Reports",
+    "news": "News",
+    "about": "About the unit",
+    "contact": "Contact",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "Language",
+    "mother": "Tehran Climbing School"
+  },
+  "mother": {
+    "name": "Tehran Climbing School",
+    "url": "https://climbingschool.ir",
+    "blurb": "Return to the mother site for the school overview, specialized units, and handout library."
+  },
+  "sample": {
+    "badge": "Sample data",
+    "notice": "This section uses clearly marked, replaceable sample content and is not final until confirmed."
+  },
+  "states": {
+    "loading": "Loading…",
+    "empty": "Nothing to show yet.",
+    "error": "Something went wrong while loading.",
+    "retry": "Try again",
+    "noResults": "No results match this search."
+  },
+  "safety": {
+    "heading": "Safety awareness (general)",
+    "lead": "Ski mountaineering and mountain skiing need planning, skills, and judgment about conditions. This text is general awareness only—it is not a substitute for in-person training, local assessment, or specialist guidance.",
+    "points": [
+      "Follow snow, avalanche, and weather information from trusted local sources; this site does not publish real conditions.",
+      "Match route, timing, and gear to the group’s actual level and keep a safety margin.",
+      "Turning back is part of the craft; do not put schedule or group pressure above safety."
+    ],
+    "disclaimer": "These notes are not expert-reviewed; they are a general awareness frame only."
+  },
+  "home": {
+    "title": "Skibergsteigen",
+    "description": "Ski mountaineering unit of Tehran Climbing School: training, tour programs, and responsible practice in snowy mountains.",
+    "heroTitle": "Skibergsteigen",
+    "heroLead": "Ski mountaineering and mountain skiing—training, tour planning, and responsible practice in winter terrain.",
+    "ctaDisciplines": "Disciplines",
+    "ctaCourses": "Courses",
+    "ctaPrograms": "Programs",
+    "disciplinesHeading": "Two main fields",
+    "disciplinesLead": "This unit focuses on mountaineering with skis and mountain skiing, while staying visually coherent with the mother site.",
+    "programsHeading": "Training and tour programs",
+    "programsLead": "Beyond courses, the unit presents programs and events related to Skibergsteigen.",
+    "valuesHeading": "Values we practice",
+    "valuesLead": "We show values through practical examples in snow programs—not slogans alone."
+  },
+  "disciplines": {
+    "title": "Disciplines",
+    "description": "Fields of the Skibergsteigen unit: ski mountaineering and mountain skiing.",
+    "heading": "Unit disciplines",
+    "lead": "The copy below is an introduction frame; operational technical details stay sample until confirmed.",
+    "skiTouring": {
+      "title": "Ski mountaineering / ski touring",
+      "body": "Moving and climbing in the mountains with touring skis, skins, and mountaineering gear—route craft, planning, and winter skills."
+    },
+    "skiing": {
+      "title": "Mountain skiing",
+      "body": "Skiing in mountain terrain with emphasis on control, reading snow, and line choice—complementary to Skibergsteigen training, not a substitute for it."
+    }
+  },
+  "courses": {
+    "title": "Courses and educational programs",
+    "description": "Sample Skibergsteigen courses (replaceable).",
+    "heading": "Courses and educational programs",
+    "lead": "The list below is sample content; level, dates, prices, and capacity are not final."
+  },
+  "programs": {
+    "title": "Programs and events",
+    "description": "Sample tour, climb, and event programs for the Skibergsteigen unit.",
+    "heading": "Tour programs and events",
+    "lead": "Sample programs illustrate call structure; dates, capacity, prices, and run status are not confirmed.",
+    "howToJoin": "How to join a program",
+    "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
+    "events": "Sample events"
+  },
+  "reports": {
+    "title": "Reports",
+    "description": "Sample structure for completed Skibergsteigen tour reports.",
+    "heading": "Reports",
+    "lead": "Reports publish after programs finish. Items below illustrate structure only and do not state real snow conditions."
+  },
+  "news": {
+    "title": "News",
+    "description": "Sample news and updates for the Skibergsteigen unit.",
+    "heading": "News",
+    "lead": "Until real news is published, only layout and sample items appear."
+  },
+  "about": {
+    "title": "About the unit",
+    "description": "How the Skibergsteigen unit sits within Tehran Climbing School.",
+    "heading": "About the Skibergsteigen unit",
+    "lead": "This is Tehran Climbing School’s specialized unit for ski mountaineering and mountain skiing.",
+    "body1": "Skibergsteigen is the German term for ski mountaineering; this site uses it naturally alongside Persian and English naming for the unit.",
+    "body2": "Design and UX stay coherent with the mother site; visual identity leans into snow and glacier tones. Operational details remain sample until confirmed."
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "Sample contact path until confirmed Skibergsteigen unit details are provided.",
+    "heading": "Contact the unit",
+    "lead": "The form validates in the browser only and is not connected to a live service.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit sample",
+    "success": "Accepted locally (real delivery is not enabled yet).",
+    "emailError": "Enter a valid email.",
+    "required": "This field is required.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Real address and phone will appear here after confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protecting nature",
+      "example": "Each sample tour call includes a snow-terrain conduct guide and waste plan."
+    },
+    "travel": {
+      "title": "Low-impact travel",
+      "example": "Programs review travel, camp, and winter-gear impact and favor lower-impact options."
+    },
+    "access": {
+      "title": "Accessibility and inclusion",
+      "example": "Prerequisites, ski level, and gear lists are written clearly so diverse participants can decide."
+    },
+    "solidarity": {
+      "title": "Solidarity and respect",
+      "example": "Working with local route communities and respecting host culture is part of the run checklist."
+    },
+    "fairness": {
+      "title": "Fairness and shared responsibility",
+      "example": "Sample capacity, costs, and roles are stated openly; shared learning is part of review."
+    }
+  },
+  "footer": {
+    "rights": "Skibergsteigen · Tehran Climbing School",
+    "photoCredit": "Hero photo: winter view toward Damavand, Mazandaran — Alireza Javaheri (CC BY 3.0)",
+    "motherLink": "Mother site"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "heading": "404",
+    "lead": "This path does not exist or has moved.",
+    "home": "Back home"
+  }
+}
