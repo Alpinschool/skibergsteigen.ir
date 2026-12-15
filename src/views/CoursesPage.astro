@@ -11,9 +11,7 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.courses.heading}</h1>
       {
-        unitCourses.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
+        unitCourses.length > 0 && (
           <div class="tcs-grid-3">
             {unitCourses.map((course) => (
               <article class="tcs-card">

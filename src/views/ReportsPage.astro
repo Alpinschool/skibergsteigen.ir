@@ -11,9 +11,7 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.reports.heading}</h1>
       {
-        unitReports.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
+        unitReports.length > 0 ? (
           <div class="tcs-grid-3">
             {unitReports.map((item) => (
               <article class="tcs-card">
@@ -21,6 +19,8 @@ const t = getMessages(locale);
               </article>
             ))}
           </div>
+        ) : (
+          <p class="tcs-lead" aria-hidden="true">&nbsp;</p>
         )
       }
     </div>

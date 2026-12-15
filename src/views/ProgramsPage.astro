@@ -11,9 +11,7 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.programs.heading}</h1>
       {
-        unitPrograms.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
+        unitPrograms.length > 0 && (
           <div class="tcs-grid-3">
             {unitPrograms.map((program) => (
               <article class="tcs-card">
@@ -24,18 +22,18 @@ const t = getMessages(locale);
         )
       }
 
-      <h2 style="margin-top: 2.5rem">{t.programs.events}</h2>
       {
-        unitEvents.length === 0 ? (
-          <div class="tcs-status" role="status">{t.states.empty}</div>
-        ) : (
-          <div class="tcs-grid-3">
-            {unitEvents.map((event) => (
-              <article class="tcs-card">
-                <h3>{event.titles[locale]}</h3>
-              </article>
-            ))}
-          </div>
+        unitEvents.length > 0 && (
+          <>
+            <h2 style="margin-top: 2.5rem">{t.programs.events}</h2>
+            <div class="tcs-grid-3">
+              {unitEvents.map((event) => (
+                <article class="tcs-card">
+                  <h3>{event.titles[locale]}</h3>
+                </article>
+              ))}
+            </div>
+          </>
         )
       }
 
