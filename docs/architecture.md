@@ -24,6 +24,8 @@ Page views in `src/views/*`; thin stubs under `src/pages/`.
 
 `src/data/content.ts` — content lists stay empty until the owner supplies entries. No outside org affiliations.
 
+Contact form delivery: see `docs/contact-form.md` (FormSubmit AJAX to `me@kavehrs.com`; no client secrets).
+
 ## Reused from previous site
 
 - Domain `CNAME`, Google site verification file

@@ -105,13 +105,16 @@
     "email": "E-Mail",
     "message": "Nachricht",
     "submit": "Senden",
-    "success": "Lokal geprüft; Zustellung ist nicht verbunden.",
+    "success": "Nachricht gesendet.",
     "emailError": "Gültige E-Mail eingeben.",
     "required": "Dieses Feld ist erforderlich.",
     "motherContactLead": "Für schulweite Anfragen die Kontaktseite der Mutterseite nutzen.",
     "motherContactLink": "Schulkontakt",
     "heading": "Kontakt zur Einheit",
-    "lead": "Das Formular prüft nur im Browser und ist nicht mit einem Live-Dienst verbunden."
+    "loading": "Wird gesendet…",
+    "error": "Senden fehlgeschlagen.",
+    "retry": "Erneut versuchen",
+    "mailSubject": "Kontakt — Bergski-Einheit (skibergsteigen.ir)"
   },
   "values": {
     "summary": "Schulwerte (Naturschutz, reisearmer Impact, Zugänglichkeit, Solidarität, Fairness und gemeinsame Verantwortung) stehen auf der Mutterseite.",

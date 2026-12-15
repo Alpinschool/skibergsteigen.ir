@@ -105,13 +105,16 @@
     "email": "Email",
     "message": "Message",
     "submit": "Submit",
-    "success": "Checked locally; delivery is not connected.",
+    "success": "Message sent.",
     "emailError": "Enter a valid email.",
     "required": "This field is required.",
     "motherContactLead": "For school-wide inquiries, use the mother site contact page.",
     "motherContactLink": "School contact",
     "heading": "Contact the unit",
-    "lead": "The form validates in the browser only and is not connected to a live service."
+    "loading": "Sending…",
+    "error": "Sending failed.",
+    "retry": "Try again",
+    "mailSubject": "Contact — Mountain skiing unit (skibergsteigen.ir)"
   },
   "values": {
     "summary": "School values (protecting nature, low-impact travel, accessibility, solidarity, fairness and collective responsibility) are on the mother site.",

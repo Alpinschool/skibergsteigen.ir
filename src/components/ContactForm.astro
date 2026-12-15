@@ -4,8 +4,9 @@ interface Props {
   t: Messages;
 }
 const { t } = Astro.props;
+const endpoint = "https://formsubmit.co/ajax/me@kavehrs.com";
 ---
-<form class="contact-form" data-contact-form novalidate>
+<form class="contact-form" data-contact-form data-endpoint={endpoint} novalidate>
   <label>
     {t.contact.name}
     <input name="name" required autocomplete="name" />
@@ -21,36 +22,138 @@ const { t } = Astro.props;
     <textarea name="message" rows="5" required></textarea>
     <p class="form-error" data-error-for="message" hidden>{t.contact.required}</p>
   </label>
-  <button class="tcs-btn tcs-btn-primary" type="submit">{t.contact.submit}</button>
+  {/* FormSubmit honeypot: filled bots are discarded server-side */}
+  <input
+    class="hp"
+    type="text"
+    name="_honey"
+    tabindex="-1"
+    autocomplete="off"
+    aria-hidden="true"
+  />
+  <input type="hidden" name="_subject" value={t.contact.mailSubject} />
+  <input type="hidden" name="_template" value="table" />
+  <input type="hidden" name="_captcha" value="false" />
+  <div class="actions">
+    <button class="tcs-btn tcs-btn-primary" type="submit" data-submit>
+      {t.contact.submit}
+    </button>
+    <button class="tcs-btn tcs-btn-ghost" type="button" data-retry hidden>
+      {t.contact.retry}
+    </button>
+  </div>
+  <p class="form-status" data-loading hidden>{t.contact.loading}</p>
   <p class="form-success" data-success hidden>{t.contact.success}</p>
+  <p class="form-error form-status" data-form-error hidden>{t.contact.error}</p>
 </form>
+
+<style>
+  .hp {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+  .form-status {
+    margin-top: 0.75rem;
+  }
+</style>
 
 <script>
   const form = document.querySelector("[data-contact-form]");
-  form?.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!(form instanceof HTMLFormElement)) return;
-    const data = new FormData(form);
-    const name = String(data.get("name") || "").trim();
-    const email = String(data.get("email") || "").trim();
-    const message = String(data.get("message") || "").trim();
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  if (form instanceof HTMLFormElement) {
+    const endpoint = form.dataset.endpoint;
+    const submitBtn = form.querySelector("[data-submit]");
+    const retryBtn = form.querySelector("[data-retry]");
+    const loading = form.querySelector("[data-loading]");
+    const success = form.querySelector("[data-success]");
+    const formError = form.querySelector("[data-form-error]");
+    /** @type {Record<string, string> | null} */
+    let lastPayload = null;
 
-    const setError = (field, show) => {
+    const setFieldError = (field, show) => {
       const el = form.querySelector(`[data-error-for="${field}"]`);
       el?.toggleAttribute("hidden", !show);
     };
 
-    setError("name", !name);
-    setError("email", !emailOk);
-    setError("message", !message);
+    const setBusy = (busy) => {
+      loading?.toggleAttribute("hidden", !busy);
+      if (submitBtn instanceof HTMLButtonElement) submitBtn.disabled = busy;
+    };
 
-    const success = form.querySelector("[data-success]");
-    if (!name || !emailOk || !message) {
+    const send = async (payload) => {
+      if (!endpoint) return;
+      setBusy(true);
+      formError?.setAttribute("hidden", "");
+      retryBtn?.setAttribute("hidden", "");
       success?.setAttribute("hidden", "");
-      return;
-    }
-    success?.removeAttribute("hidden");
-    form.reset();
-  });
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify(payload),
+        });
+        if (!res.ok) throw new Error(`status ${res.status}`);
+        await res.json().catch(() => ({}));
+        success?.removeAttribute("hidden");
+        form.reset();
+        lastPayload = null;
+      } catch {
+        formError?.removeAttribute("hidden");
+        retryBtn?.removeAttribute("hidden");
+      } finally {
+        setBusy(false);
+      }
+    };
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const name = String(data.get("name") || "").trim();
+      const email = String(data.get("email") || "").trim();
+      const message = String(data.get("message") || "").trim();
+      const honey = String(data.get("_honey") || "").trim();
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      setFieldError("name", !name);
+      setFieldError("email", !emailOk);
+      setFieldError("message", !message);
+      success?.setAttribute("hidden", "");
+      formError?.setAttribute("hidden", "");
+      retryBtn?.setAttribute("hidden", "");
+
+      if (!name || !emailOk || !message || !endpoint) return;
+      if (honey) {
+        success?.removeAttribute("hidden");
+        form.reset();
+        return;
+      }
+
+      lastPayload = {
+        name,
+        email,
+        message,
+        _subject: String(data.get("_subject") || "Contact"),
+        _template: "table",
+        _captcha: "false",
+        _honey: "",
+      };
+      void send(lastPayload);
+    });
+
+    retryBtn?.addEventListener("click", () => {
+      if (lastPayload) void send(lastPayload);
+    });
+  }
 </script>

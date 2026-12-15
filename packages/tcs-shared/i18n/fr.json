@@ -105,13 +105,16 @@
     "email": "E-mail",
     "message": "Message",
     "submit": "Envoyer",
-    "success": "Vérifié localement ; l’envoi n’est pas connecté.",
+    "success": "Message envoyé.",
     "emailError": "Saisissez un e-mail valide.",
     "required": "Ce champ est obligatoire.",
     "motherContactLead": "Pour les demandes générales à l’école, utilisez la page contact du site mère.",
     "motherContactLink": "Contact école",
     "heading": "Contacter l’unité",
-    "lead": "Le formulaire ne valide que côté navigateur et n’est pas relié à un service réel."
+    "loading": "Envoi…",
+    "error": "Échec de l’envoi.",
+    "retry": "Réessayer",
+    "mailSubject": "Contact — unité de ski de montagne (skibergsteigen.ir)"
   },
   "values": {
     "summary": "Les valeurs de l’école (protéger la nature, voyage à faible impact, accessibilité, solidarité, équité et responsabilité collective) sont sur le site mère.",
